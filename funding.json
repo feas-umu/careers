@@ -1,0 +1,389 @@
+{
+ "updated": "2026-12-26",
+ "note": "Hand-checked by the Faculty, plus open calls picked up automatically from opportunity websites. Always confirm the details on the funder's own page before applying.",
+ "items": [
+  {
+   "id": "qualcomm-make-in-africa-2027",
+   "title": "Qualcomm Make in Africa Startup Mentorship Programme 2027",
+   "funder": "Qualcomm",
+   "type": "Accelerator",
+   "amount": "US$5,000 stipend on completion, plus up to US$5,000 towards a patent filing",
+   "opens": "2026-11-17",
+   "deadline": "2027-01-24",
+   "deadline_confirmed": true,
+   "who": [
+    "Registered startups"
+   ],
+   "stage": [
+    "Prototype",
+    "Early revenue"
+   ],
+   "focus": [
+    "Hardware",
+    "Electronics and IoT"
+   ],
+   "region": "Africa",
+   "summary": "Equity-free, virtual mentorship for early-stage African hardware startups working on connectivity, edge AI, robotics and drones, industrial IoT or AI PCs. Up to 10 startups are chosen.",
+   "eligibility": [
+    "A company registered and operating in an African country",
+    "At least 6 months of hardware and embedded design work",
+    "Students qualify only as members of a registered startup from a recognised university accelerator",
+    "One proposal per company, sent from a company email address"
+   ],
+   "benefits": [
+    "One-to-one mentorship from Qualcomm engineers, business coaching and masterclasses",
+    "US$5,000 stipend for each startup that completes the programme",
+    "Up to US$5,000 reimbursed for filing a utility patent"
+   ],
+   "source": "Qualcomm",
+   "url": "https://www.qualcomm.com/company/locations/africa/qualcomm-make-in-africa"
+  },
+  {
+   "id": "global-food-system-challenge-2027",
+   "title": "Seeding The Future Global Food System Challenge 2027",
+   "funder": "Welthungerhilfe, funded by the Seeding The Future Foundation",
+   "type": "Grant",
+   "amount": "Three award levels, reported as US$25,000 to US$250,000 per award",
+   "opens": "2027-01-01",
+   "deadline": "2027-02-15",
+   "deadline_confirmed": true,
+   "who": [
+    "University teams and organisations",
+    "Registered startups"
+   ],
+   "stage": [
+    "Prototype",
+    "Early revenue"
+   ],
+   "focus": [
+    "Agriculture and food"
+   ],
+   "region": "Worldwide",
+   "summary": "Grants for innovations that make food systems more sustainable, nutritious, fair and climate-resilient. Student or researcher teams can apply through their university.",
+   "eligibility": [
+    "Non-profits, NGOs, universities and research institutes (student or researcher teams included), and early-stage social enterprises or companies",
+    "Individuals cannot apply on their own: apply through the university or a registered venture",
+    "Several organisations may apply together, with one named as lead"
+   ],
+   "benefits": [
+    "Seed grants (results expected June 2027)",
+    "Growth grants and grand prizes (results expected July 2027)"
+   ],
+   "source": "Welthungerhilfe",
+   "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application"
+  },
+  {
+   "id": "hult-prize-2027",
+   "title": "EF Hult Prize 2027",
+   "funder": "Hult Prize Foundation",
+   "type": "Prize or competition",
+   "amount": "US$1 million seed funding for the winning team",
+   "opens": null,
+   "deadline": "2027-02-28",
+   "deadline_confirmed": false,
+   "deadline_note": "Reported by other sites. The official page gives no closing date, so register early.",
+   "who": [
+    "Students"
+   ],
+   "stage": [
+    "Idea",
+    "Prototype",
+    "Early revenue"
+   ],
+   "focus": [
+    "Social impact"
+   ],
+   "region": "Worldwide",
+   "summary": "The world's largest student startup competition. Teams build a for-profit startup that advances at least one UN Sustainable Development Goal.",
+   "eligibility": [
+    "Teams of 2 to 4 members",
+    "Every member enrolled in a degree programme at a university or college",
+    "Every member aged 18 or over by 28 February 2027",
+    "Each person can be on only one team"
+   ],
+   "benefits": [
+    "US$1 million seed funding for the winner (reportedly for a 10% stake: check the terms)",
+    "Mentoring, learning resources and a global stage for the best teams"
+   ],
+   "source": "Hult Prize Foundation",
+   "url": "https://www.hultprize.org/register"
+  },
+  {
+   "id": "tef-2027",
+   "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
+   "funder": "Tony Elumelu Foundation",
+   "type": "Grant",
+   "amount": "US$5,000 non-refundable seed capital",
+   "opens": "2027-01-01",
+   "deadline": "2027-03-01",
+   "deadline_confirmed": false,
+   "deadline_note": "The foundation usually closes on 1 March. Confirm the 2027 date when the portal opens.",
+   "who": [
+    "Students",
+    "Graduates and individuals",
+    "Registered startups"
+   ],
+   "stage": [
+    "Idea",
+    "Early revenue"
+   ],
+   "focus": [
+    "Any sector"
+   ],
+   "region": "Africa (all 54 countries)",
+   "summary": "Seed funding, training and mentoring for business ideas and young businesses in any sector, open to Africans aged 18 and over, students included.",
+   "eligibility": [
+    "Africans aged 18 or over, from any of the 54 African countries",
+    "A business idea or an existing young business",
+    "Business and tax registration are needed only at the funding stage",
+    "Applying is free: the foundation never charges a fee"
+   ],
+   "benefits": [
+    "12 weeks of self-paced business training",
+    "Mentoring and access to the foundation's network",
+    "US$5,000 seed capital for entrepreneurs selected for funding"
+   ],
+   "source": "Tony Elumelu Foundation",
+   "url": "https://www.tonyelumelufoundation.org/"
+  },
+  {
+   "id": "africa-prize-engineering-innovation",
+   "title": "Africa Prize for Engineering Innovation",
+   "funder": "Royal Academy of Engineering",
+   "type": "Prize or competition",
+   "amount": "£85,000 in prizes: £50,000 to the winner, £10,000 to each of three finalists and £5,000 for the One-to-Watch award",
+   "opens": null,
+   "deadline": "2026-09-08",
+   "deadline_confirmed": true,
+   "cycle": "Opens each July and closes in September. The 2027 round ran from 13 July to 8 September 2026.",
+   "who": [
+    "Graduates and individuals",
+    "Registered startups"
+   ],
+   "stage": [
+    "Prototype",
+    "Early revenue"
+   ],
+   "focus": [
+    "Any engineering field"
+   ],
+   "region": "Sub-Saharan Africa",
+   "summary": "Africa's biggest prize for engineering innovation: an eight-month commercialisation programme and cash prizes for engineering solutions with social or environmental impact. A Ugandan innovation, YUNGA, won in 2023.",
+   "eligibility": [
+    "Lead applicant aged 18 or over, a citizen of and living in a sub-Saharan African country",
+    "Individuals or teams; engineers and non-engineers welcome",
+    "Innovation at an early stage of commercialisation, with a credible business plan",
+    "Hardware entries need a working prototype"
+   ],
+   "benefits": [
+    "Eight months of business training and mentoring by Academy Fellows",
+    "Training in the UK and a final event in Africa",
+    "Cash prizes for the winner, finalists and One-to-Watch"
+   ],
+   "source": "Royal Academy of Engineering",
+   "url": "https://africaprize.raeng.org.uk/about-the-prize/how-to-apply/"
+  },
+  {
+   "id": "mit-solve-global-challenges",
+   "title": "MIT Solve Global Challenges",
+   "funder": "MIT Solve",
+   "type": "Prize or competition",
+   "amount": "Over US$1 million in prize funding across the challenges, plus a nine-month programme",
+   "opens": null,
+   "deadline": "2026-11-02",
+   "deadline_confirmed": true,
+   "cycle": "Opens in September and closes in early November. The 2027 challenges (climate, health, learning, economic prosperity) closed on 2 November 2026.",
+   "who": [
+    "Graduates and individuals",
+    "Registered startups",
+    "University teams and organisations"
+   ],
+   "stage": [
+    "Prototype",
+    "Early revenue"
+   ],
+   "focus": [
+    "Climate and energy",
+    "Social impact"
+   ],
+   "region": "Worldwide",
+   "summary": "Tech-based, human-centred solutions to global problems. Teams selected become Solvers, with funding, expert support and partnerships.",
+   "eligibility": [
+    "Any individual, team or organisation, from any country",
+    "A technology-based solution that addresses one of the year's challenges",
+    "Early-stage solutions are welcome"
+   ],
+   "benefits": [
+    "Prize funding for selected Solvers",
+    "Nine months of expert support and access to partners"
+   ],
+   "source": "MIT Solve",
+   "url": "https://solve.mit.edu/challenges/2027-global-climate-challenge"
+  },
+  {
+   "id": "d-prize",
+   "title": "D-Prize Challenge",
+   "funder": "D-Prize",
+   "type": "Grant",
+   "amount": "Up to US$20,000 (convertible grant)",
+   "opens": null,
+   "deadline": "2026-12-06",
+   "deadline_confirmed": true,
+   "cycle": "Two rounds a year: a spring round closing in May–June and an autumn round closing in October–December.",
+   "who": [
+    "Students",
+    "Graduates and individuals"
+   ],
+   "stage": [
+    "Idea"
+   ],
+   "focus": [
+    "Social impact"
+   ],
+   "region": "Worldwide (applicants from low- and middle-income countries encouraged)",
+   "summary": "Seed funding to launch a new venture that distributes an already proven poverty intervention at scale. Most winners are first-time entrepreneurs.",
+   "eligibility": [
+    "Open to anyone or any team, for-profit or non-profit",
+    "New organisations: usually under 18 months of operation and under US$30,000 raised",
+    "Students need a clear plan to become full-time founders"
+   ],
+   "benefits": [
+    "Up to US$20,000 to pilot the venture",
+    "Interviews and feedback from the D-Prize team"
+   ],
+   "source": "D-Prize",
+   "url": "https://www.d-prize.org/"
+  },
+  {
+   "id": "nema-student-innovation-grant",
+   "title": "NEMA Research and Innovations Student Support Grant",
+   "funder": "National Environment Management Authority (NEMA), Uganda",
+   "type": "Grant",
+   "amount": "Up to UGX 5,000,000",
+   "opens": null,
+   "deadline": "2026-10-23",
+   "deadline_confirmed": true,
+   "cycle": "Yearly. The 2026–27 call closed on 23 October 2026.",
+   "who": [
+    "Students"
+   ],
+   "stage": [
+    "Prototype"
+   ],
+   "focus": [
+    "Environment"
+   ],
+   "region": "Uganda",
+   "summary": "Grants for Ugandan university students piloting environmental innovations, in pollution and waste management, ecosystems and biodiversity, or environmental digital technologies.",
+   "eligibility": [
+    "Ugandan citizens registered at an accredited Ugandan university",
+    "Innovation grant: environmental innovations at the piloting stage",
+    "Research grant: master's students who have finished coursework"
+   ],
+   "benefits": [
+    "Up to UGX 5,000,000 for the project"
+   ],
+   "source": "NEMA",
+   "url": "https://www.nema.go.ug/en/research-and-innovation-grant/"
+  },
+  {
+   "id": "asme-ishow",
+   "title": "ASME ISHOW hardware accelerator (Africa round)",
+   "funder": "American Society of Mechanical Engineers (ASME)",
+   "type": "Accelerator",
+   "amount": "A share of US$30,000 in grants plus technical support (recent Africa rounds)",
+   "opens": null,
+   "deadline": "2025-04-01",
+   "deadline_confirmed": true,
+   "cycle": "Usually opens early in the year. Africa applications closed on 1 April in 2025.",
+   "who": [
+    "Registered startups",
+    "Graduates and individuals"
+   ],
+   "stage": [
+    "Prototype"
+   ],
+   "focus": [
+    "Hardware"
+   ],
+   "region": "Worldwide, with a round for Africa",
+   "summary": "An accelerator for hardware-led social innovations in water, food, energy, health and housing. Finalists pitch to engineers and investors.",
+   "eligibility": [
+    "A hardware innovation with an existing prototype",
+    "Social or environmental impact",
+    "Ventures from Africa compete in the Africa round"
+   ],
+   "benefits": [
+    "Seed grants for the regional winners",
+    "Design reviews and technical support from ASME experts"
+   ],
+   "source": "ASME",
+   "url": "https://thisishardware.org"
+  },
+  {
+   "id": "google-startups-africa",
+   "title": "Google for Startups Accelerator: Africa",
+   "funder": "Google",
+   "type": "Accelerator",
+   "amount": "Equity-free; no cash grant (mentoring, Google experts and cloud credits)",
+   "opens": null,
+   "deadline": "2026-03-18",
+   "deadline_confirmed": true,
+   "cycle": "Yearly. The 2026 call ran from 4 February to 18 March.",
+   "who": [
+    "Registered startups"
+   ],
+   "stage": [
+    "Early revenue"
+   ],
+   "focus": [
+    "Software and AI"
+   ],
+   "region": "Africa",
+   "summary": "A three-month accelerator for African technology startups that already have traction.",
+   "eligibility": [
+    "A technology startup based in Africa",
+    "A product with users or revenue"
+   ],
+   "benefits": [
+    "Mentoring from Google engineers and partners",
+    "Workshops, sprint projects and cloud credits"
+   ],
+   "source": "Google for Startups",
+   "url": "https://startup.google.com/programs/accelerator/europe-middle-east-africa"
+  },
+  {
+   "id": "engineering-innovation-bootcamp-uganda",
+   "title": "Engineering Innovation Bootcamp Uganda",
+   "funder": "Africa Prize and Leaders in Innovation Fellowship alumni, supported by the Royal Academy of Engineering",
+   "type": "Training and mentoring",
+   "amount": "Free six-week programme ending in a national pitch finale",
+   "opens": null,
+   "deadline": "2025-12-01",
+   "deadline_confirmed": false,
+   "cycle": "The first edition ran from December 2025 to February 2026 for final-year engineering students. Watch for the next intake.",
+   "who": [
+    "Students"
+   ],
+   "stage": [
+    "Idea",
+    "Prototype"
+   ],
+   "focus": [
+    "Any engineering field"
+   ],
+   "region": "Uganda",
+   "summary": "Helps final-year engineering students turn their projects into startups, with mentoring from African engineering entrepreneurs. Finalists pitch to investors, government and industry.",
+   "eligibility": [
+    "Final-year engineering students at Ugandan universities",
+    "A project or idea you want to turn into a business"
+   ],
+   "benefits": [
+    "Six weeks of training and mentoring",
+    "A pitch at the national finale"
+   ],
+   "source": "AllAfrica (news report)",
+   "url": "https://allafrica.com/stories/202512230701.html"
+  }
+ ]
+}

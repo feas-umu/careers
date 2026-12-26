@@ -1,0 +1,79 @@
+{
+  "max_age_days": 45,
+  "sources": {
+    "jooble": {
+      "type": "jooble",
+      "enabled": true,
+      "keywords": [
+        "engineering intern",
+        "graduate engineer trainee",
+        "civil engineer",
+        "electrical engineer",
+        "mechanical engineer",
+        "water engineer",
+        "technical sales engineer"
+      ],
+      "locations": [
+        "Uganda",
+        "Kenya",
+        "Tanzania",
+        "Rwanda",
+        "DR Congo",
+        "South Sudan"
+      ]
+    },
+    "great_jobs_boards": {
+      "type": "listing_pages",
+      "enabled": true,
+      "fetch_details": true,
+      "max_details": 40,
+      "pages": [
+        {
+          "name": "Great Uganda Jobs",
+          "country": "Uganda",
+          "url": "https://www.greatugandajobs.com/search-job/newest-jobs/category-engineering-jobs-in-uganda-10"
+        },
+        {
+          "name": "Great Uganda Jobs",
+          "country": "Uganda",
+          "url": "https://www.greatugandajobs.com/employers/newest-jobs/category-internships-trainee-jobs-in-uganda-31"
+        },
+        {
+          "name": "Great Tanzania Jobs",
+          "country": "Tanzania",
+          "url": "https://www.greattanzaniajobs.com/employers/newest-jobs/job-categories/newest-jobs/category-engineering-jobs-in-tanzania-10"
+        },
+        {
+          "name": "Great Rwanda Jobs",
+          "country": "Rwanda",
+          "url": "https://www.greatrwandajobs.com/search-job/newest-jobs/category-engineering-jobs-in-rwanda-10"
+        }
+      ]
+    },
+    "rss_feeds": {
+      "type": "rss",
+      "enabled": false,
+      "feeds": [
+        {
+          "name": "Example board (replace with a real RSS feed URL)",
+          "country": "Uganda",
+          "url": "https://example.org/jobs/engineering/feed"
+        }
+      ]
+    }
+  },
+  "funding_feeds": {
+    "enabled": true,
+    "note": "Open calls found here are shown in a separate 'Found automatically' section. Only items with a deadline in the next 400 days that mention innovation, startups, prizes, grants or accelerators and are open to Africa are kept.",
+    "feeds": [
+      {
+        "name": "Opportunities for Africans",
+        "url": "https://www.opportunitiesforafricans.com/feed/"
+      },
+      {
+        "name": "Opportunity Desk",
+        "url": "https://opportunitydesk.org/feed/"
+      }
+    ]
+  }
+}

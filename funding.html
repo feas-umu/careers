@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Funding for innovators · FEAS, Uganda Martyrs University</title>
+<meta name="description" content="Grants, prizes, accelerators and training for student and graduate innovators in Uganda and East Africa, from the Faculty of Engineering and Applied Sciences, Uganda Martyrs University.">
+<meta property="og:title" content="Funding for innovators">
+<meta property="og:description" content="Grants, prizes, accelerators and training for student and graduate innovators in Uganda and East Africa, from the Faculty of Engineering and Applied Sciences, Uganda Martyrs University.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#13294b">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#results">Skip to the opportunities</a>
+<header class="site">
+  <div class="brandbar">
+    <div class="inner bar">
+      <a class="brand" href="./">
+        <img src="assets/img/crest.png" alt="Uganda Martyrs University crest" width="52" height="53">
+        <span class="brand-text"><strong>Uganda Martyrs University</strong><span>Faculty of Engineering and Applied Sciences<span class="campus">, Fort Portal Campus</span></span></span>
+      </a>
+      <div class="bar-end"><span class="who">Careers board</span></div>
+    </div>
+  </div>
+  <div class="goldrule" aria-hidden="true"></div>
+  <div class="band">
+    <div class="inner">
+      <nav class="tabs" aria-label="Careers board">
+        <a href="./">Engineering jobs</a>
+        <a href="funding.html" aria-current="page">Funding for innovators</a>
+      </nav>
+      <div class="hero">
+        <h1>Funding for innovators</h1>
+        <div class="hero-side">
+          <p>Grants, prizes, accelerators and training for students and new graduates turning an idea, a final-year project or a prototype into a product or a business.</p>
+          <div class="stats" id="stats"></div>
+          <div id="upd"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="filters-col" aria-label="Filters">
+    <details class="filters" id="fbox" open>
+      <summary>Filters <span id="fcount" class="fcount"></span></summary>
+      <div>
+        <fieldset><legend>Who can apply</legend><div class="chips" id="f-who"></div></fieldset>
+        <fieldset><legend>Your stage</legend><div class="chips" id="f-stage"></div></fieldset>
+        <fieldset><legend>Type of support</legend><div class="chips" id="f-type"></div></fieldset>
+        <fieldset><legend>Area</legend><select id="focus" aria-label="Area"><option value="">All areas</option></select></fieldset>
+        <label class="check"><input type="checkbox" id="showWatch" checked> Show the watch list (closed now, open again later)</label>
+        <button class="reset" id="reset" type="button">Clear all filters</button>
+      </div>
+    </details>
+  </aside>
+
+  <section id="results" aria-labelledby="rh">
+    <label class="search" for="q"><input id="q" type="search" placeholder="Search, e.g. hardware, food, prototype, students" autocomplete="off" aria-label="Search funding opportunities"></label>
+    <div class="results-head"><h2 id="rh">Open now and opening soon</h2><span id="count" aria-live="polite">Loading…</span></div>
+    <div class="grid" id="list"></div>
+
+    <div id="watchSec">
+      <h2 class="subhead">Watch for the next round</h2>
+      <p class="subnote">These come round every year. Start preparing now: most ask for a prototype, a short business plan or a pitch video, which take weeks to get right.</p>
+      <div class="grid" id="watchList"></div>
+    </div>
+
+    <div id="autoSec" hidden>
+      <h2 class="subhead">Found automatically this week</h2>
+      <p class="subnote">Picked up from opportunity websites by keyword and not yet checked by the Faculty. Read the eligibility on the funder's own page before applying.</p>
+      <div class="grid" id="autoList"></div>
+    </div>
+    <p class="note" id="note"></p>
+  </section>
+</main>
+
+<section class="notes" aria-labelledby="bh">
+  <div class="inner">
+    <h2 id="bh">Before you apply</h2>
+    <ul>
+      <li><strong>Check you qualify.</strong> Read the funder's own page: many ask for a registered company, a working prototype or a team of a certain size.</li>
+      <li><strong>Ask for a letter early.</strong> Several prizes need a letter of support. Ask your supervisor or the Faculty at least two weeks before the deadline.</li>
+      <li><strong>Never pay to apply.</strong> Real grants and prizes do not charge fees. If someone asks for money to process an award, it is a scam: report it to the Faculty.</li>
+      <li>Know of an opportunity for our innovators, or want to fund one? <a class="reveal" href="#" data-k="mailto" data-v="Z3UuY2EudW11QHNhZWZuYWVk"><span>Email the Dean’s office</span></a>.</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="inner">
+    <span>Faculty of Engineering and Applied Sciences, Uganda Martyrs University, P. O. Box 44, Fort Portal</span>
+    <span class="foot-contact"><a class="reveal" href="#" data-k="mailto" data-v="Z3UuY2EudW11QHNhZWZuYWVk"><svg class="ico" viewBox="0 0 20 16" aria-hidden="true"><path d="M2 1h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zm.8 2.2v.4L10 8.7l7.2-5.1v-.4L10 7.9z" fill="currentColor"/></svg><span>Email the Dean’s office</span></a><a class="reveal" href="#" data-k="tel" data-v="MDc5OTAwOTc3NjUyKw=="><svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.6 1.5l2.6 3.6c.3.5.3 1.1-.1 1.5L6.6 8c1.2 2.4 3 4.2 5.4 5.4l1.4-1.5c.4-.4 1-.5 1.5-.1l3.6 2.6c.5.4.6 1 .3 1.5l-1.3 2.2c-.4.6-1.1.9-1.8.8C8.4 18 2 11.6 1.1 4.3 1 3.6 1.3 2.9 1.9 2.5L4.1 1.2c.5-.3 1.1-.2 1.5.3z" fill="currentColor"/></svg><span>Call the Dean’s office</span></a></span>
+  </div>
+</footer>
+<script src="assets/common.js"></script>
+<script src="assets/funding.js"></script>
+</body>
+</html>

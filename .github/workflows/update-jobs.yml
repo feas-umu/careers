@@ -1,0 +1,45 @@
+name: Update jobs and funding
+on:
+  schedule:
+    - cron: "0 4 * * *"          # every day at 07:00 Kampala time
+  workflow_dispatch: {}          # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths:                       # refresh straight away when staff edit the hand-checked lists
+      - "collector/manual.json"
+      - "collector/funding-manual.json"
+      - "collector/sources.json"
+permissions:
+  contents: write
+concurrency:
+  group: update-board
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the collector (offline tests)
+        run: python -m unittest discover collector/tests -v
+      - name: Collect jobs and funding
+        env:
+          JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
+        run: python collector/collector.py
+      - name: Check the new files
+        run: |
+          python -m json.tool jobs.json > /dev/null
+          python -m json.tool funding.json > /dev/null
+          python -m unittest discover collector/tests -k Pages
+      - name: Commit if changed
+        run: |
+          git config user.name "careers-board-bot"
+          git config user.email "careers-board-bot@users.noreply.github.com"
+          git add jobs.json funding.json
+          if git diff --cached --quiet; then echo "No changes today."; exit 0; fi
+          git commit -m "Update jobs and funding $(date -u +%F)"
+          git pull --rebase --autostash origin main
+          git push
