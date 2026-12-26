@@ -110,7 +110,7 @@
     $("q").value = ""; $("role").value = ""; $("sort").value = "deadline"; $("salaryOnly").checked = false; $("showClosed").checked = false;
     render();
   });
-  if (window.matchMedia("(max-width:899px)").matches) $("fbox").open = false;
+  if (window.matchMedia("(max-width:959px)").matches) $("fbox").open = false;
   restore();
   load("jobs.json").then(d => {
     DATA = d;

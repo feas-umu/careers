@@ -118,11 +118,54 @@ class Funding(unittest.TestCase):
         self.assertEqual(sum(1 for f in d["items"] if f.get("auto")), 2)
 
 
+class Scholarships(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def test_manual_and_feed(self):
+        d = C.run_scholarships(self.tmp / "scholarships.json", CFG, FX)
+        manual = json.loads((HERE.parent / "scholarships-manual.json").read_text(encoding="utf-8"))
+        titles = {s["title"] for s in d["items"]}
+        for m in manual:
+            self.assertIn(m["title"], titles)
+            self.assertIn(C.funding_status(m), ("open", "soon", "watch"))
+            self.assertTrue(set(m["level"]) <= {"Master's", "PhD (bachelor's accepted)"}, m["id"])
+        auto = {s["title"]: s for s in d["items"] if s.get("auto")}
+        self.assertEqual(set(auto), {
+            "Example University Masters Scholarship 2027 for African Students",
+            "Erasmus Mundus Joint Master Scholarship in Renewable Energy 2027 (Fully Funded)",
+            "Direct PhD Fellowship 2027 in Singapore for International Students"})
+        em = auto["Erasmus Mundus Joint Master Scholarship in Renewable Energy 2027 (Fully Funded)"]
+        self.assertEqual((em["level"], em["coverage"], em["region"], em["deadline"]), (["Master's"], "Full", "Europe", "2027-02-01"))
+        ph = auto["Direct PhD Fellowship 2027 in Singapore for International Students"]
+        self.assertEqual((ph["level"], ph["region"], ph["field"]), (["PhD (bachelor's accepted)"], "Asia", "Engineering programmes"))
+
+    def test_phd_needing_masters_is_left_out(self):
+        d = C.run_scholarships(self.tmp / "scholarships.json", CFG, FX)
+        self.assertFalse(any("needs" in s["url"] or "phd-needs-masters" in s["url"] for s in d["items"]))
+        self.assertFalse(any("undergrad" in s["url"] or "summer-school" in s["url"] for s in d["items"]))
+
+    def test_feed_outage_keeps_open_auto_items(self):
+        C.run_scholarships(self.tmp / "scholarships.json", CFG, FX)
+        empty = self.tmp / "nofixtures"; empty.mkdir()
+        d = C.run_scholarships(self.tmp / "scholarships.json", CFG, str(empty))
+        self.assertEqual(sum(1 for s in d["items"] if s.get("auto")), 3)
+
+
 class Pages(unittest.TestCase):
     def test_data_files_are_valid(self):
         root = HERE.parent.parent
         jobs = json.loads((root / "jobs.json").read_text(encoding="utf-8"))
         funding = json.loads((root / "funding.json").read_text(encoding="utf-8"))
+        scholarships = json.loads((root / "scholarships.json").read_text(encoding="utf-8"))
+        self.assertIsInstance(scholarships["items"], list)
+        for s in scholarships["items"]:
+            for k in ("id", "title", "level", "url"):
+                self.assertTrue(s.get(k), f"{s.get('id')} lacks {k}")
+            self.assertTrue(s["url"].startswith("https://"))
         self.assertIsInstance(jobs["jobs"], list)
         self.assertIsInstance(funding["items"], list)
         for f in funding["items"]:

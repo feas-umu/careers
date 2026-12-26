@@ -75,5 +75,19 @@
         "url": "https://opportunitydesk.org/feed/"
       }
     ]
+  },
+  "scholarship_feeds": {
+    "enabled": true,
+    "note": "Master's scholarships, and PhD awards that say bachelor's graduates may apply, with a deadline in the next 400 days and open to Africa. Shown in a separate 'Found automatically' section.",
+    "feeds": [
+      {
+        "name": "Opportunities for Africans",
+        "url": "https://www.opportunitiesforafricans.com/feed/"
+      },
+      {
+        "name": "Opportunity Desk",
+        "url": "https://opportunitydesk.org/feed/"
+      }
+    ]
   }
 }

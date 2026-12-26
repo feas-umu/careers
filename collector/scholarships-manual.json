@@ -1,0 +1,530 @@
+[
+ {
+  "id": "kaust-fellowship-2027",
+  "title": "KAUST Fellowship: MS and combined MS/PhD (Fall 2027)",
+  "provider": "King Abdullah University of Science and Technology (KAUST)",
+  "level": [
+   "Master's",
+   "PhD (bachelor's accepted)"
+  ],
+  "coverage": "Full",
+  "award": "Full tuition, housing, health cover and relocation, plus a stipend of about US$20,000 a year for MS students",
+  "host": "Saudi Arabia",
+  "region": "Middle East",
+  "field": "Science and engineering",
+  "opens": "2026-09-28",
+  "deadline": "2027-01-03",
+  "deadline_confirmed": true,
+  "deadline_note": "KAUST calls its dates tentative: confirm in the application portal.",
+  "summary": "Admitted students are funded automatically: there is no separate scholarship form. Bachelor's graduates can apply for the MS or for the combined MS/PhD track (about 5.5 to 6 years); the direct PhD needs a master's.",
+  "eligibility": [
+   "A relevant bachelor's degree for the MS and the combined MS/PhD",
+   "Strong grades (KAUST asks for at least 3.0 out of 4.0 or equivalent) and English proficiency",
+   "GRE not compulsory but encouraged"
+  ],
+  "benefits": [
+   "Tuition, housing, medical and dental cover, and relocation support",
+   "Living stipend paid monthly"
+  ],
+  "source": "KAUST",
+  "url": "https://admissions.kaust.edu.sa/"
+ },
+ {
+  "id": "emjm-groundwater-2027",
+  "title": "Erasmus Mundus Joint Master: Groundwater and Global Change",
+  "provider": "IHE Delft Institute for Water Education and partner universities (Erasmus Mundus)",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition, insurance and participation costs plus €1,400 a month for two years",
+  "host": "Several European countries",
+  "region": "Europe",
+  "field": "Engineering programmes",
+  "opens": null,
+  "deadline": "2027-01-03",
+  "deadline_confirmed": true,
+  "deadline_note": "3 January 2027 (23:59 CET) is the scholarship deadline for applicants from outside Europe. Date taken from a scholarship listing: confirm on the programme's own page.",
+  "summary": "Two-year master's on groundwater, water security and climate change, for graduates in civil, hydraulic, environmental, agricultural or geological engineering and related sciences. About 15 Erasmus Mundus scholarships for 2027–2029.",
+  "eligibility": [
+   "A bachelor's degree in a relevant field",
+   "English proficiency as set by the programme",
+   "Any nationality"
+  ],
+  "benefits": [
+   "Full tuition and insurance",
+   "€1,400 a month for 24 months",
+   "Decisions expected in April 2027"
+  ],
+  "source": "ScholarshipsAds (listing)",
+  "url": "https://www.scholarshipsads.com/erasmus-mundus-groundwater-global-change-master"
+ },
+ {
+  "id": "emjm-waves-2027",
+  "title": "Erasmus Mundus Joint Master: WAVES, Water Vulnerability Engineering in Spatial Sciences",
+  "provider": "University of Twente, University of Padova and University of Ljubljana (Erasmus Mundus)",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition, insurance, fieldwork and travel contributions, plus €1,400 a month for 24 months",
+  "host": "Netherlands, Italy and Slovenia",
+  "region": "Europe",
+  "field": "Engineering programmes",
+  "opens": null,
+  "deadline": "2027-01-15",
+  "deadline_confirmed": true,
+  "deadline_note": "15 January 2027, 23:59 CET. Confirm on the programme's own page.",
+  "summary": "Two-year master's combining earth observation, hydrological modelling, machine learning and nature-based engineering for floods, droughts and water security. 18 Erasmus Mundus scholarships for the 2027 intake.",
+  "eligibility": [
+   "A bachelor's degree in engineering, earth sciences or a related field",
+   "English proficiency as set by the programme",
+   "Any nationality"
+  ],
+  "benefits": [
+   "Full tuition and insurance",
+   "€1,400 a month for 24 months",
+   "Study in three countries"
+  ],
+  "source": "Scholarships for Africans (listing)",
+  "url": "https://scholarshipsforafricans.com/scholarships/waves-erasmus-mundus-joint-master-scholarship"
+ },
+ {
+  "id": "emjm-eu4m-2027",
+  "title": "Erasmus Mundus Joint Master in Mechatronic Engineering (EU4M)",
+  "provider": "University of Oviedo with Hochschule Karlsruhe, SUPMICROTECH-ENSMM and the University of Skövde",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition and insurance plus €1,400 a month for two years",
+  "host": "Spain, Germany, France and Sweden",
+  "region": "Europe",
+  "field": "Engineering programmes",
+  "opens": "2026-10-01",
+  "deadline": "2027-01-15",
+  "deadline_confirmed": true,
+  "summary": "Two-year mechatronics master's taught partly in the local language (Spanish, German, French or English) at each university.",
+  "eligibility": [
+   "A bachelor's degree in mechanical, electrical, electronic or mechatronic engineering or similar",
+   "Language: at least B1 in your first-year teaching language and A2 in your second at the time of applying",
+   "Any nationality"
+  ],
+  "benefits": [
+   "Full tuition and insurance",
+   "€1,400 a month for 24 months",
+   "Selection results expected in March 2027"
+  ],
+  "source": "EU4M consortium",
+  "url": "https://www.eu4m.eu/inicio"
+ },
+ {
+  "id": "erasmus-mundus-catalogue-2027",
+  "title": "Erasmus Mundus Joint Masters: all programmes",
+  "provider": "European Union (Erasmus+)",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition waived plus €1,400 a month for the whole programme",
+  "host": "Two or more European countries per programme",
+  "region": "Europe",
+  "field": "Any field",
+  "opens": null,
+  "deadline": "2027-01-15",
+  "deadline_confirmed": false,
+  "deadline_note": "Each programme sets its own date: most for 2027 close between early January and mid-March.",
+  "summary": "Over 200 joint master's programmes run by groups of European universities, many in engineering, energy, water and computing. You apply to each programme directly; there is no central form and no application fee.",
+  "eligibility": [
+   "A bachelor's degree (or final year) in a relevant field",
+   "English or other language requirements set by each programme",
+   "Any nationality"
+  ],
+  "benefits": [
+   "Tuition waived for scholarship holders",
+   "€1,400 a month for the full programme"
+  ],
+  "source": "European Commission",
+  "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+ },
+ {
+  "id": "stipendium-hungaricum-2027",
+  "title": "Stipendium Hungaricum Scholarship 2027/28",
+  "provider": "Government of Hungary (Tempus Public Foundation)",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition exemption, monthly stipend, accommodation contribution and medical insurance",
+  "host": "Hungary",
+  "region": "Europe",
+  "field": "Any field",
+  "opens": "2026-12-14",
+  "deadline": "2027-02-01",
+  "deadline_confirmed": true,
+  "deadline_note": "Extended from 15 January to 1 February 2027. Uganda's Ministry of Education and Sports nominates candidates, so follow its advert as well.",
+  "summary": "Full scholarships at Hungarian universities, many with English-taught engineering master's. Uganda is a Sending Partner through the Ministry of Education and Sports.",
+  "eligibility": [
+   "A bachelor's degree for master's study (the PhD needs a master's)",
+   "Nomination by the Ministry of Education and Sports, Uganda",
+   "Admission requirements of the chosen Hungarian university"
+  ],
+  "benefits": [
+   "Tuition exemption",
+   "Monthly stipend and an accommodation contribution",
+   "Medical insurance"
+  ],
+  "source": "Stipendium Hungaricum",
+  "url": "https://stipendiumhungaricum.hu/news/application-deadline-extended-to-1-february-2027-important-updates-for-applicants/"
+ },
+ {
+  "id": "vlir-uos-icp-2027",
+  "title": "VLIR-UOS ICP Connect Scholarships for Master's Programmes 2027/28",
+  "provider": "VLIR-UOS, Belgium",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition, travel, insurance and a monthly allowance for living costs",
+  "host": "Belgium (Flanders)",
+  "region": "Europe",
+  "field": "Any field",
+  "opens": null,
+  "deadline": "2027-02-28",
+  "deadline_confirmed": true,
+  "deadline_note": "28 February 2027 for most programmes; check the deadline of the programme you choose.",
+  "summary": "Full scholarships for 12 English-taught, development-related master's programmes at Flemish universities (12, 24 or 36 months). Uganda is an eligible country.",
+  "eligibility": [
+   "Nationals of the VLIR-UOS eligible countries (Uganda included)",
+   "A bachelor's degree and the admission requirements of the programme",
+   "Apply for only one ICP programme per year"
+  ],
+  "benefits": [
+   "Tuition fees, travel and insurance",
+   "Monthly allowance for board and lodging",
+   "Covers the full length of the programme"
+  ],
+  "source": "VLIR-UOS",
+  "url": "https://www.vliruos.be/en/scholarships/scholarships_in_flanders/scholarships_for_master_programmes_(icp)/114"
+ },
+ {
+  "id": "turkiye-burslari-2027",
+  "title": "Türkiye Scholarships (Türkiye Bursları) 2027: master's",
+  "provider": "Government of Türkiye (YTB)",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition, monthly stipend, accommodation, return flight, health insurance and a one-year Turkish course",
+  "host": "Türkiye",
+  "region": "Europe",
+  "field": "Any field",
+  "opens": "2027-01-10",
+  "deadline": "2027-02-20",
+  "deadline_confirmed": false,
+  "deadline_note": "Based on YTB's usual calendar (10 January to 20 February). Confirm on the official site when it opens.",
+  "summary": "Fully funded government scholarship at Turkish universities, with placement handled by YTB. Engineering is included.",
+  "eligibility": [
+   "A bachelor's degree for master's study (the PhD needs a master's)",
+   "Under 30 years old for master's",
+   "Interview for shortlisted candidates"
+  ],
+  "benefits": [
+   "Tuition and monthly stipend",
+   "Accommodation, return flight and health insurance",
+   "One-year Turkish language course"
+  ],
+  "source": "Türkiye Scholarships",
+  "url": "https://www.turkiyeburslari.gov.tr/"
+ },
+ {
+  "id": "mcf-aub-2027",
+  "title": "Mastercard Foundation Scholars Program at the American University of Beirut 2027–28",
+  "provider": "Mastercard Foundation and the American University of Beirut",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Full scholarship for an on-campus master's (thesis or non-thesis)",
+  "host": "Lebanon",
+  "region": "Middle East",
+  "field": "Any field",
+  "opens": null,
+  "deadline": "2027-03-15",
+  "deadline_confirmed": true,
+  "summary": "Full master's scholarships for young people from African countries, Lebanon and refugee communities, across AUB's master's programmes, including engineering.",
+  "eligibility": [
+   "Young people from an African country (or Lebanon, or refugees)",
+   "Admission to an on-campus AUB master's programme",
+   "Apply through AUB graduate admissions"
+  ],
+  "benefits": [
+   "Full scholarship for the master's programme",
+   "Leadership and community support from the Scholars Program"
+  ],
+  "source": "Global South Opportunities (listing)",
+  "url": "https://www.globalsouthopportunities.com/2026/12/06/mastercard-27/"
+ },
+ {
+  "id": "akf-isp-2027",
+  "title": "Aga Khan Foundation International Scholarship Programme 2027",
+  "provider": "Aga Khan Foundation",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Partial",
+  "award": "Tuition and living costs, given as 50% grant and 50% loan",
+  "host": "Any country",
+  "region": "Anywhere",
+  "field": "Any field",
+  "opens": null,
+  "deadline": "2027-03-31",
+  "deadline_confirmed": false,
+  "deadline_note": "The 2027 round opens early in the year (date not yet announced); the usual deadline is 31 March. Apply through the Aga Khan office in Uganda.",
+  "summary": "For outstanding students from selected developing countries, Uganda included, who have no other way to fund a postgraduate degree. Mostly master's.",
+  "eligibility": [
+   "Nationals of the listed countries, Uganda included, living there",
+   "Excellent academic record and admission to a reputable university",
+   "No other means of financing the studies"
+  ],
+  "benefits": [
+   "Tuition and living expenses",
+   "Half is a grant, half a loan repaid after studies"
+  ],
+  "source": "Aga Khan Development Network",
+  "url": "https://the.akdn/en/international-scholarships"
+ },
+ {
+  "id": "astar-singa",
+  "title": "A*STAR Singapore International Graduate Award (SINGA)",
+  "provider": "A*STAR with NUS, NTU, SUTD, SMU and SIT, Singapore",
+  "level": [
+   "PhD (bachelor's accepted)"
+  ],
+  "coverage": "Full",
+  "award": "Full tuition, monthly stipend, one-off airfare grant and settling-in allowance (bond-free)",
+  "host": "Singapore",
+  "region": "Asia",
+  "field": "Science and engineering",
+  "opens": null,
+  "deadline": "2027-06-01",
+  "deadline_confirmed": false,
+  "deadline_note": "SINGA has two rounds a year, closing on 1 June (January intake) and 1 December (August intake). Confirm on A*STAR's page.",
+  "cycle": "Two rounds a year, closing on 1 June and 1 December.",
+  "summary": "Bond-free PhD award in science and engineering at a Singapore university or A*STAR institute. Singapore universities admit PhD students straight from a bachelor's degree.",
+  "eligibility": [
+   "International students with excellent results in their bachelor's (or master's) degree",
+   "Strong interest in research leading to a PhD in science or engineering",
+   "Good written and spoken English"
+  ],
+  "benefits": [
+   "Full tuition and a monthly stipend for up to four years",
+   "One-off airfare grant and settling-in allowance"
+  ],
+  "source": "A*STAR",
+  "url": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa"
+ },
+ {
+  "id": "chevening",
+  "title": "Chevening Scholarships",
+  "provider": "UK Government (Foreign, Commonwealth and Development Office)",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition, monthly stipend, return flights and other allowances for a one-year UK master's",
+  "host": "United Kingdom",
+  "region": "Europe",
+  "field": "Any field",
+  "opens": null,
+  "deadline": "2026-10-07",
+  "deadline_confirmed": false,
+  "cycle": "Usually opens in early August and closes in early October.",
+  "summary": "The UK government's flagship scholarship for future leaders: one-year master's at any UK university.",
+  "eligibility": [
+   "Citizen of a Chevening-eligible country (Uganda is one)",
+   "An undergraduate degree that qualifies for a UK master's",
+   "At least two years of work experience",
+   "Applications to three UK master's courses"
+  ],
+  "benefits": [
+   "Full tuition and a monthly living allowance",
+   "Return flights to the UK"
+  ],
+  "source": "Chevening",
+  "url": "https://www.chevening.org/scholarships/"
+ },
+ {
+  "id": "commonwealth-uk",
+  "title": "Commonwealth Scholarships for master's study in the UK",
+  "provider": "Commonwealth Scholarship Commission in the UK",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition, return airfare, monthly stipend and other allowances",
+  "host": "United Kingdom",
+  "region": "Europe",
+  "field": "Any field",
+  "opens": null,
+  "deadline": "2026-12-08",
+  "deadline_confirmed": true,
+  "cycle": "Master's and Shared Scholarships usually open in September–October. The 2027/28 Shared Scholarships closed on 8 December 2026.",
+  "summary": "UK master's scholarships for Commonwealth citizens in development-related fields. Commonwealth Master's Scholarships go through a national nominating agency (in Uganda, the Ministry of Education and Sports); Shared Scholarships go through UK universities.",
+  "eligibility": [
+   "Citizen of and living in an eligible Commonwealth country (Uganda is one)",
+   "At least an upper second-class bachelor's degree",
+   "Unable to afford UK study without the scholarship"
+  ],
+  "benefits": [
+   "Tuition, return airfare and a monthly stipend",
+   "Thesis and arrival allowances"
+  ],
+  "source": "Commonwealth Scholarship Commission",
+  "url": "https://cscuk.fcdo.gov.uk/scholarships/"
+ },
+ {
+  "id": "chinese-government-moes",
+  "title": "Chinese Government Scholarship (through the Ministry of Education and Sports)",
+  "provider": "Government of China, nominated by the Ministry of Education and Sports, Uganda",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition, accommodation, monthly stipend and medical insurance",
+  "host": "China",
+  "region": "Asia",
+  "field": "Any field",
+  "opens": null,
+  "deadline": "2026-12-15",
+  "deadline_confirmed": true,
+  "cycle": "The Ministry advertises around November each year; the 2027/28 call closed on 15 December 2026.",
+  "summary": "Full scholarships at Chinese universities for Ugandans, including engineering master's, nominated by the Ministry of Education and Sports.",
+  "eligibility": [
+   "Ugandan citizens with a bachelor's degree for master's study",
+   "Apply through the Ministry's advert",
+   "Chinese-taught programmes need HSK 4"
+  ],
+  "benefits": [
+   "Tuition and accommodation",
+   "Monthly stipend and medical insurance"
+  ],
+  "source": "Ministry of Education and Sports",
+  "url": "https://www.education.go.ug/"
+ },
+ {
+  "id": "mext-uganda",
+  "title": "Japanese Government (MEXT) Scholarship for research students",
+  "provider": "Government of Japan, through the Embassy of Japan in Uganda",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition, monthly allowance and return airfare",
+  "host": "Japan",
+  "region": "Asia",
+  "field": "Any field",
+  "opens": null,
+  "deadline": "2026-05-20",
+  "deadline_confirmed": true,
+  "cycle": "Usually opens in late April and closes in late May at the Embassy of Japan in Uganda (2026: 23 April to 20 May).",
+  "summary": "Graduate study in Japan, starting as a research student. Applicants with a bachelor's apply for a master's; the PhD needs a master's.",
+  "eligibility": [
+   "Ugandan citizens with a first-class or upper second-class honours degree",
+   "Written exams and an interview at the embassy"
+  ],
+  "benefits": [
+   "Tuition and a monthly allowance",
+   "Return airfare"
+  ],
+  "source": "Embassy of Japan in Uganda",
+  "url": "https://www.ug.emb-japan.go.jp/itpr_en/culture_study.html"
+ },
+ {
+  "id": "pan-african-university",
+  "title": "Pan African University scholarships (water, energy and climate engineering)",
+  "provider": "African Union",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Tuition, accommodation, stipend and travel",
+  "host": "Algeria (PAUWES), Kenya (PAUSTI) and other institutes",
+  "region": "Africa",
+  "field": "Engineering programmes",
+  "opens": null,
+  "deadline": "2025-12-15",
+  "deadline_confirmed": true,
+  "cycle": "The 2026–27 call ran from 15 November to 15 December 2025. No 2027–28 call has been seen yet: check the PAU website.",
+  "summary": "Fully funded master's at African Union institutes. PAUWES in Algeria offers water, energy and climate change master's with engineering options; PAUSTI in Kenya (electrical, mechatronic, civil engineering) did not take new students in 2026.",
+  "eligibility": [
+   "African citizens",
+   "Age limit for master's: 25 for men, 28 for women",
+   "A good bachelor's degree in a relevant field"
+  ],
+  "benefits": [
+   "Tuition and accommodation",
+   "Monthly stipend and travel"
+  ],
+  "source": "African Union",
+  "url": "https://au.int/en/announcements/20251115/pan-african-university-call-scholarships-applications-academic-year-2026-2027"
+ },
+ {
+  "id": "daad-epos",
+  "title": "DAAD scholarships for development-related master's courses (EPOS)",
+  "provider": "German Academic Exchange Service (DAAD)",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Monthly stipend, travel, health insurance and other allowances",
+  "host": "Germany",
+  "region": "Europe",
+  "field": "Engineering programmes",
+  "opens": null,
+  "deadline": "2026-10-31",
+  "deadline_confirmed": false,
+  "cycle": "Most courses close between August and October, about a year before the course starts. DAAD announced cuts to some programmes in 2026: check that your course still offers EPOS.",
+  "summary": "Scholarships for selected German master's courses relevant to development, many in engineering, water, energy and infrastructure. Applications go directly to the university course, not to DAAD.",
+  "eligibility": [
+   "A bachelor's degree in a relevant field",
+   "Usually at least two years of relevant work experience",
+   "Degree obtained no more than six years before applying"
+  ],
+  "benefits": [
+   "Monthly stipend",
+   "Travel allowance and health insurance"
+  ],
+  "source": "DAAD",
+  "url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/deadlines_2027_28.pdf"
+ },
+ {
+  "id": "mastercard-foundation-scholars",
+  "title": "Mastercard Foundation Scholars Program (other partner universities)",
+  "provider": "Mastercard Foundation",
+  "level": [
+   "Master's"
+  ],
+  "coverage": "Full",
+  "award": "Full scholarship: tuition, living costs, travel and leadership support",
+  "host": "Partner universities in Africa, Europe and North America",
+  "region": "Anywhere",
+  "field": "Any field",
+  "opens": null,
+  "deadline": "2026-12-15",
+  "deadline_confirmed": false,
+  "cycle": "Each partner university runs its own call, mostly between September and January (for example Cambridge, Edinburgh, UBC, McGill, Carnegie Mellon University Africa).",
+  "summary": "Full master's scholarships for young Africans at partner universities. Each university sets its own fields, dates and rules.",
+  "eligibility": [
+   "Young people from African countries",
+   "Admission to an eligible master's at the partner university",
+   "Commitment to giving back to your community"
+  ],
+  "benefits": [
+   "Tuition, accommodation and living costs",
+   "Travel and leadership programme"
+  ],
+  "source": "Mastercard Foundation",
+  "url": "https://mastercardfdn.org/"
+ }
+]

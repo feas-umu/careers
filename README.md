@@ -1,11 +1,12 @@
-# FEAS careers board: engineering jobs and funding for innovators
+# FEAS careers board: engineering jobs, funding for innovators and scholarships
 
-Two pages for students and new graduates of the Faculty of Engineering and Applied Sciences, Uganda Martyrs University:
+Three pages for students and new graduates of the Faculty of Engineering and Applied Sciences, Uganda Martyrs University:
 
 - **Jobs** (`index.html`): internships, graduate trainee places and early-career engineering jobs in Uganda and East Africa.
 - **Funding for innovators** (`funding.html`): grants, prizes, accelerators and training for students and graduates turning an idea, a final-year project or a prototype into a product or a business.
+- **Scholarships** (`scholarships.html`): funded master's degrees, and PhD awards that accept a bachelor's degree, open to Ugandan engineering graduates.
 
-Both update themselves every morning at 07:00 Kampala time through GitHub Actions. Nothing needs a server, a database or a paid service.
+All three update themselves every morning at 07:00 Kampala time through GitHub Actions. Nothing needs a server, a database or a paid service.
 
 ## Publish it on the faculty GitHub (about 10 minutes)
 
@@ -14,13 +15,13 @@ Both update themselves every morning at 07:00 Kampala time through GitHub Action
 3. **Settings → Pages**: Source "Deploy from a branch", branch `main`, folder `/ (root)`. Save.
 4. **Settings → Actions → General → Workflow permissions**: choose "Read and write permissions". Save. (The daily update needs this to save the new lists.)
 5. Optional, for more jobs: get a free Jooble API key at jooble.org/api/about and add it under **Settings → Secrets and variables → Actions → New repository secret**, name `JOOBLE_KEY`.
-6. **Actions → "Update jobs and funding" → Run workflow**, to test it once. A green tick means it worked.
+6. **Actions → "Update jobs, funding and scholarships" → Run workflow**, to test it once. A green tick means it worked.
 
 The board is then at `https://feas-umu.github.io/jobs/` (replace `feas-umu` with the organisation's name). Link to it from the faculty website and the student services site.
 
-## Adding a job or a funding opportunity by hand
+## Adding a job, funding opportunity or scholarship by hand
 
-Staff edit two files directly on GitHub (open the file, click the pencil, edit, "Commit changes"). The board refreshes within a few minutes.
+Staff edit three files directly on GitHub (open the file, click the pencil, edit, "Commit changes"). The board refreshes within a few minutes.
 
 **A job** (for example an employer who emailed the Faculty): add an entry to `collector/manual.json`. Copy an existing entry and change it. Hand-added jobs are always shown until their `deadline` (YYYY-MM-DD). Jobs without a deadline drop off 45 days after they were first listed.
 
@@ -41,6 +42,18 @@ Staff edit two files directly on GitHub (open the file, click the pencil, edit, 
 | `region`, `summary`, `eligibility`, `benefits` | short plain sentences |
 | `source`, `url` | the funder's own page (must start with `https://`) |
 
+**A scholarship**: add an entry to `collector/scholarships-manual.json`. It works like the funding list (`opens`, `deadline`, `deadline_confirmed`, `deadline_note`, `cycle`, `summary`, `eligibility`, `benefits`, `source`, `url`), with these fields instead of `who`, `stage` and `focus`:
+
+| Field | What to put |
+|---|---|
+| `provider` | who awards it |
+| `level` | `Master's` and/or `PhD (bachelor's accepted)`. Only list a PhD award if a bachelor's degree is enough to apply. |
+| `coverage` | `Full` or `Partial` |
+| `award` | what it covers, in words |
+| `host` | where you study, e.g. `Hungary` |
+| `region` | `Europe`, `Asia`, `Middle East`, `Africa`, `Americas`, `Oceania` or `Anywhere` |
+| `field` | `Engineering programmes`, `Science and engineering` or `Any field` |
+
 If an edit breaks the file (a missing comma, for example), the daily run stops with a red cross and the board keeps showing yesterday's lists. Open the failed run on the Actions tab to see the line.
 
 ## What the daily update does
@@ -59,6 +72,10 @@ If an edit breaks the file (a missing comma, for example), the daily run stops w
 - Reads the RSS feeds under `funding_feeds` in `sources.json` and adds open calls that mention innovation, startups, prizes, grants or accelerators, are open to Africa, and have a deadline in the next 400 days. These appear in a separate section labelled "Found automatically: check details". Scholarships, jobs, conferences and courses are left out.
 - When a good automatic find is confirmed, copy it into `funding-manual.json` with the proper eligibility; it then moves to the main list.
 
+**Scholarships**
+- Takes every entry in `collector/scholarships-manual.json` (hand-checked).
+- Reads the feeds under `scholarship_feeds` in `sources.json` and adds master's scholarships, and PhD awards that say bachelor's graduates may apply, that are open to Africa and close in the next 400 days. PhD awards that ask for a master's, undergraduate scholarships, summer schools and short courses are left out. These appear in a separate "Found automatically" section.
+
 **Safety nets**
 - If a website fails or suddenly returns nothing, the adverts it gave last time are kept until they expire, and the run shows a yellow warning on the Actions tab.
 - The page warns visitors if the lists have not been refreshed for more than 3 days.
@@ -67,7 +84,7 @@ If an edit breaks the file (a missing comma, for example), the daily run stops w
 Run it yourself:
 
 ```bash
-python collector/collector.py                     # live run: writes jobs.json and funding.json
+python collector/collector.py                     # live run: writes jobs.json, funding.json and scholarships.json
 python -m unittest discover collector/tests -v    # offline tests
 python -m http.server 8000                        # then open http://localhost:8000
 ```
@@ -75,7 +92,7 @@ python -m http.server 8000                        # then open http://localhost:8
 ## Weekly check (10 minutes)
 
 - Open the Actions tab: the last runs should be green. Yellow warnings name any website that stopped working.
-- Glance at new jobs and at "Found automatically" funding items. Move good ones into the manual files; remove anything wrong.
+- Glance at new jobs and at the "Found automatically" funding items and scholarships. Move good ones into the manual files; remove anything wrong.
 - In January, July and September, check the "Watch for the next round" items and update their dates when the new round opens.
 
 ## Notes

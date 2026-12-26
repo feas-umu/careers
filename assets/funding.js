@@ -123,7 +123,7 @@
   $("reset").addEventListener("click", () => {
     st.who.clear(); st.stage.clear(); st.type.clear(); $("q").value = ""; $("focus").value = ""; $("showWatch").checked = true; render();
   });
-  if (window.matchMedia("(max-width:899px)").matches) $("fbox").open = false;
+  if (window.matchMedia("(max-width:959px)").matches) $("fbox").open = false;
   restore();
   load("funding.json").then(d => {
     DATA = d; ITEMS = (d.items || []).filter(f => f && f.title);

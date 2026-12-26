@@ -9,13 +9,15 @@ Jobs:    pulls engineering adverts from the sources in sources.json, keeps the o
 Funding: takes the hand-checked opportunities in funding-manual.json, adds open calls found in
          the funding RSS feeds in sources.json (keyword-filtered, labelled as automatic),
          drops what has closed for good, and writes funding.json.
+Scholarships: the hand-checked list in scholarships-manual.json, plus master's scholarships (and
+         PhD awards that accept a bachelor's degree) found in the same feeds, written to scholarships.json.
 
 If a source fails or suddenly returns nothing, the adverts it gave last time are kept until they
 expire, so one broken website never empties the board.
 
 Usage:
     python collector/collector.py                         # live run, writes jobs.json and funding.json in the repo root
-    python collector/collector.py --only funding          # just the funding list
+    python collector/collector.py --only funding          # just the funding list (or: jobs, scholarships)
     python collector/collector.py --fixtures collector/tests/fixtures --out-dir /tmp/test   # offline test
 
 Environment variables:
@@ -83,7 +85,17 @@ def allowed(url):
     rp = _robots[base]
     return True if rp is None else rp.can_fetch(UA, url)
 
+_cache = {}
 def get(url, data=None, headers=None, fixtures=None):
+    key = (url, data, fixtures)
+    if data is None and key in _cache:
+        return _cache[key]
+    body = _get(url, data, headers, fixtures)
+    if data is None:
+        _cache[key] = body
+    return body
+
+def _get(url, data=None, headers=None, fixtures=None):
     if fixtures:
         name = hashlib.md5(url.encode()).hexdigest()[:10]
         for f in Path(fixtures).glob(f"{name}*"):
@@ -390,7 +402,8 @@ F_FOCUS = [("Hardware", r"hardware|engineering|manufactur|robot|\biot\b|device|p
            ("Climate and energy", r"climate|energy|solar|renewable|clean ?tech"), ("Environment", r"environment|waste|plastic|recycl|circular"),
            ("Health", r"health|medical|medtech"), ("Software and AI", r"\bai\b|artificial intelligence|software|digital|fintech")]
 
-def src_funding_feed(feed, fx):
+def feed_items(feed, fx):
+    """Every item of an RSS feed with a usable https link and a deadline within the next 400 days."""
     body = get(feed["url"], fixtures=fx)
     if not body:
         return []
@@ -403,8 +416,6 @@ def src_funding_feed(feed, fx):
         full = text(it.findtext("content:encoded", default="", namespaces=ns)) or desc
         cats = " ".join(text(c.text) for c in it.findall("category"))
         blob = " ".join([title, desc, full[:3000], cats])
-        if not F_WANT.search(title + " " + cats) or F_SKIP.search(title) or not F_WHERE.search(blob):
-            continue
         m = re.search(r"(?:application\s+)?deadline\s*(?:date)?\s*[:\-–]\s*([^|<\n]{6,48})", blob, re.I)
         deadline = parse_date(m.group(1)) if m else None
         if not deadline or deadline < TODAY or deadline > TODAY + dt.timedelta(days=400):
@@ -413,11 +424,21 @@ def src_funding_feed(feed, fx):
         if not url.startswith("https://"):
             continue
         summary = re.sub(r"\s*(The post|Read more|Continue reading).*$", "", desc)[:260].rstrip()
+        out.append(dict(title=title, desc=desc, cats=cats, blob=blob, deadline=deadline, url=url,
+                        summary=summary + ("…" if len(desc) > 260 else "")))
+    return out
+
+def src_funding_feed(feed, fx):
+    out = []
+    for i in feed_items(feed, fx):
+        title, blob, deadline, url, summary = i["title"], i["blob"], i["deadline"], i["url"], i["summary"]
+        if not F_WANT.search(title + " " + i["cats"]) or F_SKIP.search(title) or not F_WHERE.search(blob):
+            continue
         out.append(dict(
             id="auto-" + hashlib.md5(norm(title).encode()).hexdigest()[:10], title=title[:160], funder="", auto=True,
             type=(guess(blob, F_TYPES) or ["Grant"])[0], amount=None, opens=None, deadline=deadline.isoformat(), deadline_confirmed=True,
             who=guess(blob, F_WHO), stage=[], focus=guess(blob, F_FOCUS)[:3], region="Check the eligibility on the funder's page",
-            summary=summary + ("…" if len(desc) > 260 else ""), eligibility=[], benefits=[], source=feed["name"], url=url,
+            summary=summary, eligibility=[], benefits=[], source=feed["name"], url=url,
             collected_by=feed["name"]))
     return out
 
@@ -452,7 +473,7 @@ def run_funding(out_path, cfg, fixtures=None):
     seen = set(titles)
     for f in sorted(auto, key=lambda f: f["deadline"]):
         k = norm(f["title"])[:30]
-        if k in seen or any(t and (t in norm(f["title"]) or norm(f["title"])[:20] in t) for t in titles):
+        if k in seen or any(t and t in norm(f["title"]) for t in titles):
             continue  # already in the hand-checked list
         seen.add(k)
         items.append(f)
@@ -467,10 +488,103 @@ def run_funding(out_path, cfg, fixtures=None):
     return data
 
 
+# ---------------------------------------------------------------- scholarships
+S_WANT = re.compile(r"scholarship|fellowship|bursar|studentship|graduate award|stipend", re.I)
+S_LEVEL = re.compile(r"master|\bmsc\b|\bm\.sc|postgraduate|graduate|\bphd\b|doctora", re.I)
+S_SKIP = re.compile(r"undergraduate only|short course|summer school|winter school|exchange|conference|online course|postdoc|"
+                    r"journalis|internship|\bjobs?\b|vacanc|essay|writing|poetry|photo|film|music|art prize|leadership programme", re.I)
+S_NEED_MASTERS = re.compile(r"(hold|have|possess|completed|obtained|require[sd]?)\s+(a|an|the)?\s*(relevant\s+)?master'?s?\s+degree|"
+                            r"master'?s?\s+degree\s+(is\s+)?(required|mandatory)", re.I)
+S_BACHELOR_OK = re.compile(r"bachelor'?s?\s+(degree\s+)?(holders?|graduates?)|(with|holding)\s+a\s+bachelor|"
+                           r"directly\s+(after|from)\s+(a|your|their)\s+bachelor|straight\s+from\s+(a\s+)?bachelor", re.I)
+S_REGIONS = [("Europe", r"europe|\buk\b|united kingdom|britain|england|scotland|germany|france|netherlands|belgium|sweden|norway|denmark|finland|"
+              r"italy|spain|portugal|hungary|poland|austria|switzerland|ireland|czech|türkiye|turkey|erasmus"),
+             ("Asia", r"china|japan|korea|singapore|taiwan|malaysia|india|thailand|hong kong|indonesia"),
+             ("Middle East", r"saudi|qatar|emirates|\buae\b|lebanon|israel|kuwait|oman|jordan"),
+             ("Americas", r"\busa\b|united states|america|canada|mexico|brazil|chile"),
+             ("Oceania", r"australia|new zealand"),
+             ("Africa", r"south africa|kenya|uganda|tanzania|rwanda|ghana|nigeria|egypt|morocco|ethiopia|algeria|senegal|botswana|mauritius")]
+S_FIELD = [("Engineering programmes", r"engineer"), ("Science and engineering", r"\bstem\b|science|technolog")]
+
+def src_scholarship_feed(feed, fx):
+    out = []
+    for i in feed_items(feed, fx):
+        title, blob = i["title"], i["blob"]
+        if not S_WANT.search(title) or not S_LEVEL.search(title + " " + i["desc"]) or S_SKIP.search(title) or not F_WHERE.search(blob):
+            continue
+        if re.search(r"undergraduate|bachelor", title, re.I) and not re.search(r"master|postgraduate|graduate|phd", title, re.I):
+            continue  # first-degree scholarships are not for our graduates
+        phd = bool(re.search(r"\bphd\b|doctora", title, re.I))
+        # a master's scholarship says so in its title; the description only counts when the title doesn't name a PhD
+        # (otherwise "applicants must hold a master's degree" would read as a master's scholarship)
+        masters = bool(re.search(r"master|\bmsc\b|\bm\.sc|postgraduate", title, re.I)) or \
+                  (not phd and bool(re.search(r"master'?s (scholarship|programme|program|study|studies)|\bmsc\b|postgraduate", i["desc"], re.I)))
+        levels = []
+        if masters:
+            levels.append("Master's")
+        if phd and S_BACHELOR_OK.search(blob) and not S_NEED_MASTERS.search(blob):
+            levels.append("PhD (bachelor's accepted)")
+        if not levels:
+            continue  # a PhD award that needs a master's
+        region = next((r for r, rx in S_REGIONS if re.search(rx, title, re.I)), None) or \
+                 next((r for r, rx in S_REGIONS if re.search(rx, blob[:600], re.I)), "Check the details")
+        out.append(dict(
+            id="auto-" + hashlib.md5(norm(title).encode()).hexdigest()[:10], title=title[:160], provider="", auto=True,
+            level=levels, coverage="Full" if re.search(r"fully[ -]funded|full scholarship|full funding", blob, re.I) else "Check the details",
+            award=None, host="", region=region, field=(guess(blob, S_FIELD) or ["Any field"])[0],
+            opens=None, deadline=i["deadline"].isoformat(), deadline_confirmed=True, summary=i["summary"],
+            eligibility=[], benefits=[], source=feed["name"], url=i["url"], collected_by=feed["name"]))
+    return out
+
+def run_scholarships(out_path, cfg, fixtures=None):
+    prev_auto = [s for s in previous(out_path, "items") if s.get("auto")]
+    manual = json.loads((HERE / "scholarships-manual.json").read_text(encoding="utf-8"))
+    items, titles = [], set()
+    for s in manual:
+        if funding_status(s) == "closed":
+            print(f"  scholarships: '{s['title']}' has closed and has no next round; dropped (remove it from scholarships-manual.json)")
+            continue
+        items.append(s)
+        titles.add(norm(s["title"])[:30])
+
+    scfg = cfg.get("scholarship_feeds", {})
+    auto = []
+    if scfg.get("enabled", False):
+        for feed in scfg.get("feeds", []):
+            try:
+                got = src_scholarship_feed(feed, fixtures)
+            except Exception as e:
+                got = []
+                warn(f"scholarship feed '{feed['name']}' failed: {e}")
+            print(f"{feed['name']}: {len(got)} open scholarships")
+            if not got:
+                kept = [s for s in prev_auto if s.get("collected_by") == feed["name"] and funding_status(s) == "open"]
+                if kept:
+                    warn(f"scholarship feed '{feed['name']}' gave nothing; keeping its {len(kept)} scholarships from last time until they close")
+                got = kept
+            auto += got
+    seen = set(titles)
+    for s in sorted(auto, key=lambda s: s["deadline"]):
+        k = norm(s["title"])[:30]
+        if k in seen or any(t and t in norm(s["title"]) for t in titles):
+            continue
+        seen.add(k)
+        items.append(s)
+
+    data = {
+        "updated": TODAY.isoformat(),
+        "note": "Hand-checked by the Faculty, plus scholarships picked up automatically from opportunity websites. Always confirm the details on the provider's own page before applying.",
+        "items": items,
+    }
+    write(out_path, data)
+    print(f"wrote {len(items)} scholarships to {out_path} ({sum(1 for s in items if s.get('auto'))} found automatically)")
+    return data
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--out-dir", default=str(ROOT), help="folder for jobs.json and funding.json (default: the repository root)")
-    ap.add_argument("--only", choices=["jobs", "funding"])
+    ap.add_argument("--only", choices=["jobs", "funding", "scholarships"])
     ap.add_argument("--fixtures")
     a = ap.parse_args()
     cfg = json.loads((HERE / "sources.json").read_text(encoding="utf-8"))
@@ -479,3 +593,5 @@ if __name__ == "__main__":
         run_jobs(out / "jobs.json", cfg, a.fixtures)
     if a.only in (None, "funding"):
         run_funding(out / "funding.json", cfg, a.fixtures)
+    if a.only in (None, "scholarships"):
+        run_scholarships(out / "scholarships.json", cfg, a.fixtures)
