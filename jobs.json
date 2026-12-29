@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Collected automatically from public job boards and checked against our course and level filters, plus adverts checked by hand. Always confirm details on the original advert before applying.",
  "coverage": {
   "Uganda": "Read Great Uganda Jobs, plus adverts sent to the Faculty. 21 matching adverts in this update.",
   "Kenya": "Adverts sent to the Faculty only; no job board for this country is set up yet. 2 matching adverts in this update.",
-  "Tanzania": "Read Great Tanzania Jobs, plus adverts sent to the Faculty. 8 matching adverts in this update.",
-  "Rwanda": "Read Great Rwanda Jobs, plus adverts sent to the Faculty. 3 matching adverts in this update.",
+  "Tanzania": "Read Great Tanzania Jobs, plus adverts sent to the Faculty. 9 matching adverts in this update.",
+  "Rwanda": "Read Great Rwanda Jobs, plus adverts sent to the Faculty. 5 matching adverts in this update.",
   "DR Congo": "Adverts sent to the Faculty only; no job board for this country is set up yet. 0 matching adverts in this update.",
   "South Sudan": "Adverts sent to the Faculty only; no job board for this country is set up yet. 0 matching adverts in this update."
  },
@@ -439,6 +439,33 @@
    "first_seen": "2026-12-26"
   },
   {
+   "title": "Assistant Engineering Officer (Water)",
+   "employer": "Amuria District Service Commission",
+   "country": "Uganda",
+   "location": "Amuria District, Uganda",
+   "url": "https://www.greatugandajobs.com/search-job/job-detail/job-Assistant-Engineering-Officer-Water-job-at-Amuria-District-Service-Commission-113522",
+   "source": "Great Uganda Jobs",
+   "deadline": "2027-01-29",
+   "collected_by": "great_jobs_boards",
+   "disciplines": [
+    "Civil",
+    "Electrical",
+    "Mechanical"
+   ],
+   "roles": [
+    "Engineering",
+    "Technical Admin"
+   ],
+   "level": "Entry Level",
+   "qualification": "Diploma",
+   "experience": "Not stated in the advert",
+   "requirements": [
+    "See the full advert for requirements"
+   ],
+   "id": "cb12bacec01d",
+   "first_seen": "2026-12-29"
+  },
+  {
    "title": "Seconded Technical Assistance Engineer",
    "employer": "Fika",
    "country": "Uganda",
@@ -594,79 +621,82 @@
    "first_seen": "2026-12-26"
   },
   {
-   "title": "District Engineer",
-   "employer": "Namayingo District Service Commission",
+   "title": "Graduate Trainee - Research & Learning",
+   "employer": "Asigma",
    "country": "Uganda",
-   "location": "Namayingo District",
-   "url": "https://www.greatugandajobs.com/search-job/job-detail/job-District-Engineer-job-at-Namayingo-District-Service-Commission-112332",
+   "location": "Kampala",
+   "url": "https://www.greatugandajobs.com/employers/job-detail/job-Graduate-Trainee-Research-Learning-job-at-Asigma-113585",
    "source": "Great Uganda Jobs",
-   "deadline": "2027-01-08",
+   "deadline": "2027-01-11",
    "collected_by": "great_jobs_boards",
    "disciplines": [
     "Civil",
     "Electrical"
+   ],
+   "roles": [
+    "Engineering"
+   ],
+   "level": "Graduate Trainee",
+   "qualification": "Diploma",
+   "experience": "About 1 year",
+   "requirements": [
+    "Excel/Word/PowerPoint and English communication, numerical ability",
+    "Excel/Word/PowerPoint and English communication, numerical ability"
+   ],
+   "id": "db6609bdf486",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Graduate Trainee – Outgrowers",
+   "employer": "Kakira Sugar Limited",
+   "country": "Uganda",
+   "location": "Uganda",
+   "url": "https://www.greatugandajobs.com/employers/job-detail/job-Graduate-Trainee-–-Outgrowers-job-at-Kakira-Sugar-Limited-113565",
+   "source": "Great Uganda Jobs",
+   "deadline": "2027-01-11",
+   "collected_by": "great_jobs_boards",
+   "disciplines": [
+    "Civil",
+    "Electrical",
+    "Mechanical"
+   ],
+   "roles": [
+    "Engineering"
+   ],
+   "level": "Graduate Trainee",
+   "qualification": "Bachelor's",
+   "experience": "Not stated in the advert",
+   "requirements": [
+    "See the full advert for requirements"
+   ],
+   "id": "f8df903e843d",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "A-Level Teacher – Technical Drawing and Engineering Science",
+   "employer": "DirectAid Islamic Boys Seminary",
+   "country": "Tanzania",
+   "location": "Tanzania",
+   "url": "https://www.greattanzaniajobs.com/employers/job-detail/job-A-Level-Teacher-–-Technical-Drawing-and-Engineering-Science-job-at-DirectAid-Islamic-Boys-Seminary-91644",
+   "source": "Great Tanzania Jobs",
+   "deadline": "2026-12-31",
+   "collected_by": "great_jobs_boards",
+   "disciplines": [
+    "Civil",
+    "Electrical",
+    "Mechanical"
    ],
    "roles": [
     "Engineering"
    ],
    "level": "Entry Level",
-   "qualification": "Diploma",
-   "experience": "Not stated in the advert",
-   "requirements": [
-    "See the full advert for requirements"
-   ],
-   "id": "f413b22573de",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "title": "TASC-CGT-COMMERCIAL GRADUATE TRAINEE",
-   "employer": "Q-Sourcing Limited trading",
-   "country": "Uganda",
-   "location": "Kampala",
-   "url": "https://www.greatugandajobs.com/employers/job-detail/job-TASC-CGT-COMMERCIAL-GRADUATE-TRAINEE-job-at-Q-Sourcing-Limited-trading-113008",
-   "source": "Great Uganda Jobs",
-   "deadline": "2026-12-28",
-   "collected_by": "great_jobs_boards",
-   "disciplines": [
-    "Civil",
-    "Electrical"
-   ],
-   "roles": [
-    "Engineering"
-   ],
-   "level": "Graduate Trainee",
    "qualification": "Bachelor's",
    "experience": "Not stated in the advert",
    "requirements": [
     "See the full advert for requirements"
    ],
-   "id": "41297104254f",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "title": "COMMERCIAL GRADUATE TRAINEE",
-   "employer": "The Assessment and Skilling Center (TASC)",
-   "country": "Uganda",
-   "location": "Kampala, Uganda",
-   "url": "https://www.greatugandajobs.com/employers/job-detail/job-COMMERCIAL-GRADUATE-TRAINEE-job-at-The-Assessment-and-Skilling-Center-TASC-112781",
-   "source": "Great Uganda Jobs",
-   "deadline": "2026-12-28",
-   "collected_by": "great_jobs_boards",
-   "disciplines": [
-    "Civil",
-    "Electrical"
-   ],
-   "roles": [
-    "Engineering"
-   ],
-   "level": "Graduate Trainee",
-   "qualification": "Bachelor's",
-   "experience": "Not stated in the advert",
-   "requirements": [
-    "See the full advert for requirements"
-   ],
-   "id": "73c9df1104e7",
-   "first_seen": "2026-12-26"
+   "id": "ad0a77723d9e",
+   "first_seen": "2026-12-29"
   },
   {
    "title": "Engineer Pastefill QAQC",
@@ -844,6 +874,54 @@
    ],
    "id": "f1ae699789df",
    "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Biomedical Field Engineer",
+   "employer": "VIVACARE HEALTH Solutions Ltd",
+   "country": "Rwanda",
+   "location": "Rwanda",
+   "url": "https://www.greatrwandajobs.com/search-job/job-detail/job-Biomedical-Field-Engineer-job-at-VIVACARE-HEALTH-Solutions-Ltd-50217",
+   "source": "Great Rwanda Jobs",
+   "deadline": "2027-01-11",
+   "collected_by": "great_jobs_boards",
+   "disciplines": [
+    "Electrical"
+   ],
+   "roles": [
+    "Engineering"
+   ],
+   "level": "Entry Level",
+   "qualification": "Bachelor's",
+   "experience": "Not stated in the advert",
+   "requirements": [
+    "See the full advert for requirements"
+   ],
+   "id": "f45ecc793df6",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Biomedical Engineering Intern",
+   "employer": "VIVACARE HEALTH Solutions Ltd",
+   "country": "Rwanda",
+   "location": "Rwanda",
+   "url": "https://www.greatrwandajobs.com/search-job/job-detail/job-Biomedical-Engineering-Intern-job-at-VIVACARE-HEALTH-Solutions-Ltd-50219",
+   "source": "Great Rwanda Jobs",
+   "deadline": "2027-01-11",
+   "collected_by": "great_jobs_boards",
+   "disciplines": [
+    "Electrical"
+   ],
+   "roles": [
+    "Engineering"
+   ],
+   "level": "Internship",
+   "qualification": "Bachelor's",
+   "experience": "Not stated in the advert",
+   "requirements": [
+    "See the full advert for requirements"
+   ],
+   "id": "89bf38b7bd6c",
+   "first_seen": "2026-12-29"
   },
   {
    "title": "Postdoctoral Researcher (Decentralized Photovoltaics Performance Modeling)",
