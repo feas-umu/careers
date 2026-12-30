@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Collected automatically from public job boards and checked against our course and level filters, plus adverts checked by hand. Always confirm details on the original advert before applying.",
  "coverage": {
   "Uganda": "Read Great Uganda Jobs, plus adverts sent to the Faculty. 21 matching adverts in this update.",
   "Kenya": "Adverts sent to the Faculty only; no job board for this country is set up yet. 2 matching adverts in this update.",
-  "Tanzania": "Read Great Tanzania Jobs, plus adverts sent to the Faculty. 9 matching adverts in this update.",
-  "Rwanda": "Read Great Rwanda Jobs, plus adverts sent to the Faculty. 5 matching adverts in this update.",
+  "Tanzania": "Read Great Tanzania Jobs, plus adverts sent to the Faculty. 5 matching adverts in this update.",
+  "Rwanda": "Read Great Rwanda Jobs, plus adverts sent to the Faculty. 8 matching adverts in this update.",
   "DR Congo": "Adverts sent to the Faculty only; no job board for this country is set up yet. 0 matching adverts in this update.",
   "South Sudan": "Adverts sent to the Faculty only; no job board for this country is set up yet. 0 matching adverts in this update."
  },
@@ -411,34 +411,6 @@
    "first_seen": "2026-12-26"
   },
   {
-   "id": "tz-kunity-irrigation",
-   "title": "Irrigation Engineer, 4 posts",
-   "employer": "K-Unity",
-   "country": "Tanzania",
-   "location": "Dar es Salaam",
-   "disciplines": [
-    "Water",
-    "Civil"
-   ],
-   "roles": [
-    "Engineering"
-   ],
-   "level": "1–2 Years",
-   "qualification": "Bachelor's",
-   "experience": "About 12 months",
-   "salary": null,
-   "deadline": "2026-12-29",
-   "requirements": [
-    "Degree in engineering",
-    "Irrigation design, water management or agricultural projects (useful)",
-    "Works with technical teams and farmers"
-   ],
-   "source": "Great Tanzania Jobs",
-   "url": "https://www.greattanzaniajobs.com/employers/job-detail/job-Irrigation-Engineer:-4-Posts-job-at-K-Unity-90910",
-   "collected_by": "manual",
-   "first_seen": "2026-12-26"
-  },
-  {
    "title": "Assistant Engineering Officer (Water)",
    "employer": "Amuria District Service Commission",
    "country": "Uganda",
@@ -595,30 +567,29 @@
    "first_seen": "2026-12-26"
   },
   {
-   "title": "ELECTRICIAN",
-   "employer": "Makerere University Business School ( MUBS )",
+   "title": "Recruitment Executive - Trainee",
+   "employer": "Litarm Consults",
    "country": "Uganda",
-   "location": "Main Campus, Nakawa",
-   "url": "https://www.greatugandajobs.com/search-job/job-detail/job-ELECTRICIAN-job-at-Makerere-University-Business-School-MUBS-112857",
+   "location": "Kampala",
+   "url": "https://www.greatugandajobs.com/employers/job-detail/job-Recruitment-Executive-Trainee-job-at-Litarm-Consults-113759",
    "source": "Great Uganda Jobs",
-   "deadline": "2026-12-29",
+   "deadline": "2027-01-12",
    "collected_by": "great_jobs_boards",
    "disciplines": [
     "Civil",
-    "Electrical",
-    "Mechanical"
+    "Electrical"
    ],
    "roles": [
     "Engineering"
    ],
-   "level": "Entry Level",
-   "qualification": "Diploma",
+   "level": "Graduate Trainee",
+   "qualification": "Bachelor's",
    "experience": "Not stated in the advert",
    "requirements": [
     "See the full advert for requirements"
    ],
-   "id": "7054a032f315",
-   "first_seen": "2026-12-26"
+   "id": "683fa2811e00",
+   "first_seen": "2026-12-30"
   },
   {
    "title": "Graduate Trainee - Research & Learning",
@@ -802,37 +773,13 @@
    "first_seen": "2026-12-26"
   },
   {
-   "title": "Surveyor: 1 Post",
-   "employer": "K-Unity",
-   "country": "Tanzania",
-   "location": "Tanzania",
-   "url": "https://www.greattanzaniajobs.com/employers/job-detail/job-Surveyor:-1-Post-job-at-K-Unity-90915",
-   "source": "Great Tanzania Jobs",
-   "deadline": "2026-12-29",
-   "collected_by": "great_jobs_boards",
-   "disciplines": [
-    "Civil"
-   ],
-   "roles": [
-    "Engineering"
-   ],
-   "level": "Entry Level",
-   "qualification": "Bachelor's",
-   "experience": "Not stated in the advert",
-   "requirements": [
-    "See the full advert for requirements"
-   ],
-   "id": "55baa9f6e324",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "title": "Heavy Equipment Mechanic (3 Posts)",
-   "employer": "Kijani Pamoja Company Limited",
-   "country": "Tanzania",
-   "location": "Tanzania",
-   "url": "https://www.greattanzaniajobs.com/employers/job-detail/job-Heavy-Equipment-Mechanic-3-Posts-job-at-Kijani-Pamoja-Company-Limited-90839",
-   "source": "Great Tanzania Jobs",
-   "deadline": "2026-12-29",
+   "title": "Engineers (MEP)",
+   "employer": "MAVO Services",
+   "country": "Rwanda",
+   "location": "Rwanda",
+   "url": "https://www.greatrwandajobs.com/search-job/job-detail/job-Engineers-MEP-job-at-MAVO-Services-50362",
+   "source": "Great Rwanda Jobs",
+   "deadline": "2027-01-12",
    "collected_by": "great_jobs_boards",
    "disciplines": [
     "Civil",
@@ -848,20 +795,20 @@
    "requirements": [
     "See the full advert for requirements"
    ],
-   "id": "b8820f177800",
-   "first_seen": "2026-12-26"
+   "id": "728e38fd693e",
+   "first_seen": "2026-12-30"
   },
   {
-   "title": "Surveyor (1 Post)",
-   "employer": "Kijani Pamoja Company Limited",
-   "country": "Tanzania",
-   "location": "Tanzania",
-   "url": "https://www.greattanzaniajobs.com/employers/job-detail/job-Surveyor-1-Post-job-at-Kijani-Pamoja-Company-Limited-90827",
-   "source": "Great Tanzania Jobs",
-   "deadline": "2026-12-29",
+   "title": "Electrician",
+   "employer": "MAVO Services",
+   "country": "Rwanda",
+   "location": "Rwanda",
+   "url": "https://www.greatrwandajobs.com/search-job/job-detail/job-Electrician-job-at-MAVO-Services-50363",
+   "source": "Great Rwanda Jobs",
+   "deadline": "2027-01-12",
    "collected_by": "great_jobs_boards",
    "disciplines": [
-    "Civil"
+    "Electrical"
    ],
    "roles": [
     "Engineering"
@@ -872,8 +819,35 @@
    "requirements": [
     "See the full advert for requirements"
    ],
-   "id": "f1ae699789df",
-   "first_seen": "2026-12-26"
+   "id": "2e6c740613fe",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Engineering Coordinator",
+   "employer": "Four Points by Sheraton Kigali",
+   "country": "Rwanda",
+   "location": "Rwanda",
+   "url": "https://www.greatrwandajobs.com/search-job/job-detail/job-Engineering-Coordinator-job-at-Four-Points-by-Sheraton-Kigali-50318",
+   "source": "Great Rwanda Jobs",
+   "deadline": "2027-01-12",
+   "collected_by": "great_jobs_boards",
+   "disciplines": [
+    "Civil",
+    "Electrical",
+    "Mechanical"
+   ],
+   "roles": [
+    "Engineering",
+    "Project Management"
+   ],
+   "level": "Entry Level",
+   "qualification": "Bachelor's",
+   "experience": "Not stated in the advert",
+   "requirements": [
+    "See the full advert for requirements"
+   ],
+   "id": "1fc70a24bff4",
+   "first_seen": "2026-12-30"
   },
   {
    "title": "Biomedical Field Engineer",
