@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Collected automatically from public job boards and checked against our course and level filters, plus adverts checked by hand. Always confirm details on the original advert before applying.",
  "coverage": {
-  "Uganda": "Read Great Uganda Jobs, plus adverts sent to the Faculty. 21 matching adverts in this update.",
+  "Uganda": "Read Great Uganda Jobs, plus adverts sent to the Faculty. 23 matching adverts in this update.",
   "Kenya": "Adverts sent to the Faculty only; no job board for this country is set up yet. 2 matching adverts in this update.",
-  "Tanzania": "Read Great Tanzania Jobs, plus adverts sent to the Faculty. 5 matching adverts in this update.",
-  "Rwanda": "Read Great Rwanda Jobs, plus adverts sent to the Faculty. 8 matching adverts in this update.",
+  "Tanzania": "Read Great Tanzania Jobs, plus adverts sent to the Faculty. 6 matching adverts in this update.",
+  "Rwanda": "Read Great Rwanda Jobs, plus adverts sent to the Faculty. 7 matching adverts in this update.",
   "DR Congo": "Adverts sent to the Faculty only; no job board for this country is set up yet. 0 matching adverts in this update.",
   "South Sudan": "Adverts sent to the Faculty only; no job board for this country is set up yet. 0 matching adverts in this update."
  },
@@ -411,6 +411,82 @@
    "first_seen": "2026-12-26"
   },
   {
+   "title": "Cementing Lab Operator",
+   "employer": "Exquisite Solution",
+   "country": "Uganda",
+   "location": "Kampala and Buliisa or Hoima oilfields, Uganda",
+   "url": "https://www.greatugandajobs.com/search-job/job-detail/job-Cementing-Lab-Operator-job-at-Exquisite-Solution-113949",
+   "source": "Great Uganda Jobs",
+   "deadline": "2027-01-15",
+   "collected_by": "great_jobs_boards",
+   "disciplines": [
+    "Electrical",
+    "Mechanical"
+   ],
+   "roles": [
+    "Engineering"
+   ],
+   "level": "1–2 Years",
+   "qualification": "Diploma",
+   "experience": "About 1 year",
+   "requirements": [
+    "See the full advert for requirements"
+   ],
+   "id": "bebca456c4bd",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "QESH Compliance Engineer",
+   "employer": "True North Consult Ltd",
+   "country": "Uganda",
+   "location": "Uganda",
+   "url": "https://www.greatugandajobs.com/search-job/job-detail/job-QESH-Compliance-Engineer-job-at-True-North-Consult-Ltd-113909",
+   "source": "Great Uganda Jobs",
+   "deadline": "2027-01-15",
+   "collected_by": "great_jobs_boards",
+   "disciplines": [
+    "Civil",
+    "Electrical"
+   ],
+   "roles": [
+    "Engineering"
+   ],
+   "level": "1–2 Years",
+   "qualification": "Diploma",
+   "experience": "About 2 years",
+   "requirements": [
+    "See the full advert for requirements"
+   ],
+   "id": "0a27f067b00c",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "QESH Planning Engineer",
+   "employer": "True North Consult Ltd",
+   "country": "Uganda",
+   "location": "Kampala",
+   "url": "https://www.greatugandajobs.com/search-job/job-detail/job-QESH-Planning-Engineer-job-at-True-North-Consult-Ltd-113911",
+   "source": "Great Uganda Jobs",
+   "deadline": "2027-01-15",
+   "collected_by": "great_jobs_boards",
+   "disciplines": [
+    "Civil",
+    "Electrical"
+   ],
+   "roles": [
+    "Engineering",
+    "Project Management"
+   ],
+   "level": "1–2 Years",
+   "qualification": "Diploma",
+   "experience": "About 2 years",
+   "requirements": [
+    "See the full advert for requirements"
+   ],
+   "id": "c11ef21dd8f4",
+   "first_seen": "2026-12-31"
+  },
+  {
    "title": "Assistant Engineering Officer (Water)",
    "employer": "Amuria District Service Commission",
    "country": "Uganda",
@@ -517,54 +593,30 @@
    "first_seen": "2026-12-26"
   },
   {
-   "title": "District Engineer",
-   "employer": "Arua District Local Government",
+   "title": "Graduate Trainee Fleet Officer (4 posts)",
+   "employer": "C4 Logistics Ltd",
    "country": "Uganda",
-   "location": "Arua District, Uganda",
-   "url": "https://www.greatugandajobs.com/search-job/job-detail/job-District-Engineer-job-at-Arua-District-Local-Government-113057",
+   "location": "Kampala",
+   "url": "https://www.greatugandajobs.com/employers/job-detail/job-Graduate-Trainee-Fleet-Officer-4-posts-job-at-C4-Logistics-Ltd-113943",
    "source": "Great Uganda Jobs",
-   "deadline": "2027-01-14",
+   "deadline": "2026-12-31",
    "collected_by": "great_jobs_boards",
    "disciplines": [
     "Civil",
     "Electrical"
    ],
    "roles": [
-    "Engineering"
+    "Engineering",
+    "Technical Admin"
    ],
-   "level": "Entry Level",
-   "qualification": "Diploma",
+   "level": "Graduate Trainee",
+   "qualification": "Bachelor's",
    "experience": "Not stated in the advert",
    "requirements": [
     "See the full advert for requirements"
    ],
-   "id": "df2cf4d52176",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "title": "Environment and Biodiversity Field Officer (EBFO)",
-   "employer": "TotalEnergies",
-   "country": "Uganda",
-   "location": "Site",
-   "url": "https://www.greatugandajobs.com/search-job/job-detail/job-Environment-and-Biodiversity-Field-Officer-EBFO-job-at-TotalEnergies-112873",
-   "source": "Great Uganda Jobs",
-   "deadline": "2026-12-30",
-   "collected_by": "great_jobs_boards",
-   "disciplines": [
-    "Electrical"
-   ],
-   "roles": [
-    "Engineering",
-    "Technical Admin"
-   ],
-   "level": "1–2 Years",
-   "qualification": "Bachelor's",
-   "experience": "About 2 years",
-   "requirements": [
-    "See the full advert for requirements"
-   ],
-   "id": "77702a536324",
-   "first_seen": "2026-12-26"
+   "id": "cc5fe1f562cd",
+   "first_seen": "2026-12-31"
   },
   {
    "title": "Recruitment Executive - Trainee",
@@ -642,6 +694,30 @@
    ],
    "id": "f8df903e843d",
    "first_seen": "2026-12-29"
+  },
+  {
+   "title": "UAV Survey Pilot and Photogrammetrist",
+   "employer": "Tanzania GIS & ICT Solutions (TANGIS) Limited",
+   "country": "Tanzania",
+   "location": "Tanzania",
+   "url": "https://www.greattanzaniajobs.com/employers/job-detail/job-UAV-Survey-Pilot-and-Photogrammetrist-job-at-Tanzania-GIS-ICT-Solutions-TANGIS-Limited-91847",
+   "source": "Great Tanzania Jobs",
+   "deadline": "2027-01-13",
+   "collected_by": "great_jobs_boards",
+   "disciplines": [
+    "Civil"
+   ],
+   "roles": [
+    "Engineering"
+   ],
+   "level": "Entry Level",
+   "qualification": "Bachelor's",
+   "experience": "Not stated in the advert",
+   "requirements": [
+    "See the full advert for requirements"
+   ],
+   "id": "b93034029cd0",
+   "first_seen": "2026-12-31"
   },
   {
    "title": "A-Level Teacher – Technical Drawing and Engineering Science",
@@ -946,33 +1022,6 @@
     "See the full advert for requirements"
    ],
    "id": "2fb4c87bdc99",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "title": "Student Services Officer - College of Engineering - CMU Africa",
-   "employer": "Carnegie Mellon University",
-   "country": "Rwanda",
-   "location": "Rwanda",
-   "url": "https://www.greatrwandajobs.com/search-job/job-detail/job-Student-Services-Officer-College-of-Engineering-CMU-Africa-job-at-Carnegie-Mellon-University-50000",
-   "source": "Great Rwanda Jobs",
-   "deadline": "2026-12-30",
-   "collected_by": "great_jobs_boards",
-   "disciplines": [
-    "Civil",
-    "Electrical",
-    "Mechanical"
-   ],
-   "roles": [
-    "Engineering",
-    "Technical Admin"
-   ],
-   "level": "Entry Level",
-   "qualification": "Bachelor's",
-   "experience": "Not stated in the advert",
-   "requirements": [
-    "See the full advert for requirements"
-   ],
-   "id": "b38b0e065498",
    "first_seen": "2026-12-26"
   }
  ]
