@@ -1,42 +1,15 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Collected automatically from public job boards and checked against our course and level filters, plus adverts checked by hand. Always confirm details on the original advert before applying.",
  "coverage": {
-  "Uganda": "Read Great Uganda Jobs, plus adverts sent to the Faculty. 23 matching adverts in this update.",
+  "Uganda": "Read Great Uganda Jobs, plus adverts sent to the Faculty. 20 matching adverts in this update.",
   "Kenya": "Adverts sent to the Faculty only; no job board for this country is set up yet. 2 matching adverts in this update.",
-  "Tanzania": "Read Great Tanzania Jobs, plus adverts sent to the Faculty. 6 matching adverts in this update.",
-  "Rwanda": "Read Great Rwanda Jobs, plus adverts sent to the Faculty. 7 matching adverts in this update.",
+  "Tanzania": "Read Great Tanzania Jobs, plus adverts sent to the Faculty. 4 matching adverts in this update.",
+  "Rwanda": "Read Great Rwanda Jobs, plus adverts sent to the Faculty. 6 matching adverts in this update.",
   "DR Congo": "Adverts sent to the Faculty only; no job board for this country is set up yet. 0 matching adverts in this update.",
   "South Sudan": "Adverts sent to the Faculty only; no job board for this country is set up yet. 0 matching adverts in this update."
  },
  "jobs": [
-  {
-   "id": "ug-surepay-eng-intern",
-   "title": "Engineering Intern",
-   "employer": "SurePay Limited",
-   "country": "Uganda",
-   "location": "Kampala (head office)",
-   "disciplines": [
-    "Electrical"
-   ],
-   "roles": [
-    "Engineering"
-   ],
-   "level": "Internship",
-   "qualification": "Bachelor's",
-   "experience": "None. Open to students on industrial training and recent graduates",
-   "salary": null,
-   "deadline": "2026-12-31",
-   "requirements": [
-    "Student on industrial training or recent graduate",
-    "Interest in building engineering skills in a fintech company",
-    "CV and cover letter; subject line \"Internship – Engineering\""
-   ],
-   "source": "Great Uganda Jobs",
-   "url": "https://www.greatugandajobs.com/search-job/job-detail/job-Engineering-Intern-job-at-SurePay-Limited-113393",
-   "collected_by": "manual",
-   "first_seen": "2026-12-26"
-  },
   {
    "id": "ug-othee-elec-trainee",
    "title": "Electrical Engineering Technician Trainee",
@@ -325,35 +298,6 @@
    "first_seen": "2026-12-26"
   },
   {
-   "id": "ug-must-asst-lecturer",
-   "title": "Assistant Lecturer, Biomedical Engineering Sciences",
-   "employer": "Mbarara University of Science and Technology",
-   "country": "Uganda",
-   "location": "Mbarara City",
-   "disciplines": [
-    "Electrical",
-    "Mechanical"
-   ],
-   "roles": [
-    "Engineering Education"
-   ],
-   "level": "1–2 Years",
-   "qualification": "Master's",
-   "experience": "About 12 months",
-   "salary": null,
-   "deadline": "2026-12-31",
-   "requirements": [
-    "Master's in biomedical, electrical, mechatronics or related engineering",
-    "Upper Second BSc in biomedical, electrical, computer or mechanical engineering",
-    "Aged 35 or under; ERB registration is an advantage",
-    "One PDF (10 MB max) by the online form or email; no hard copies"
-   ],
-   "source": "Great Uganda Jobs",
-   "url": "https://www.greatugandajobs.com/search-job/job-detail/job-Assistant-Lecturer-Biomedical-Engineering-sciences-job-at-Mbarara-University-of-Science-and-Technology-112710",
-   "collected_by": "manual",
-   "first_seen": "2026-12-26"
-  },
-  {
    "id": "ke-twyford-gtp",
    "title": "Graduate Trainee Programme – Electrical & Mechanical Engineering",
    "employer": "Twyford Tile",
@@ -593,32 +537,6 @@
    "first_seen": "2026-12-26"
   },
   {
-   "title": "Graduate Trainee Fleet Officer (4 posts)",
-   "employer": "C4 Logistics Ltd",
-   "country": "Uganda",
-   "location": "Kampala",
-   "url": "https://www.greatugandajobs.com/employers/job-detail/job-Graduate-Trainee-Fleet-Officer-4-posts-job-at-C4-Logistics-Ltd-113943",
-   "source": "Great Uganda Jobs",
-   "deadline": "2026-12-31",
-   "collected_by": "great_jobs_boards",
-   "disciplines": [
-    "Civil",
-    "Electrical"
-   ],
-   "roles": [
-    "Engineering",
-    "Technical Admin"
-   ],
-   "level": "Graduate Trainee",
-   "qualification": "Bachelor's",
-   "experience": "Not stated in the advert",
-   "requirements": [
-    "See the full advert for requirements"
-   ],
-   "id": "cc5fe1f562cd",
-   "first_seen": "2026-12-31"
-  },
-  {
    "title": "Recruitment Executive - Trainee",
    "employer": "Litarm Consults",
    "country": "Uganda",
@@ -720,32 +638,6 @@
    "first_seen": "2026-12-31"
   },
   {
-   "title": "A-Level Teacher – Technical Drawing and Engineering Science",
-   "employer": "DirectAid Islamic Boys Seminary",
-   "country": "Tanzania",
-   "location": "Tanzania",
-   "url": "https://www.greattanzaniajobs.com/employers/job-detail/job-A-Level-Teacher-–-Technical-Drawing-and-Engineering-Science-job-at-DirectAid-Islamic-Boys-Seminary-91644",
-   "source": "Great Tanzania Jobs",
-   "deadline": "2026-12-31",
-   "collected_by": "great_jobs_boards",
-   "disciplines": [
-    "Civil",
-    "Electrical",
-    "Mechanical"
-   ],
-   "roles": [
-    "Engineering"
-   ],
-   "level": "Entry Level",
-   "qualification": "Bachelor's",
-   "experience": "Not stated in the advert",
-   "requirements": [
-    "See the full advert for requirements"
-   ],
-   "id": "ad0a77723d9e",
-   "first_seen": "2026-12-29"
-  },
-  {
    "title": "Engineer Pastefill QAQC",
    "employer": "AngloGold Ashanti Geita Gold Mine",
    "country": "Tanzania",
@@ -819,33 +711,6 @@
     "See the full advert for requirements"
    ],
    "id": "c41b0b537480",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "title": "Engineer 1 – UG Planning",
-   "employer": "AngloGold Ashanti Geita Gold Mine",
-   "country": "Tanzania",
-   "location": "Tanzania",
-   "url": "https://www.greattanzaniajobs.com/employers/job-detail/job-Engineer-1-–-UG-Planning-job-at-AngloGold-Ashanti-Geita-Gold-Mine-91122",
-   "source": "Great Tanzania Jobs",
-   "deadline": "2026-12-31",
-   "collected_by": "great_jobs_boards",
-   "disciplines": [
-    "Civil",
-    "Electrical",
-    "Mechanical"
-   ],
-   "roles": [
-    "Engineering",
-    "Project Management"
-   ],
-   "level": "Entry Level",
-   "qualification": "Bachelor's",
-   "experience": "Not stated in the advert",
-   "requirements": [
-    "See the full advert for requirements"
-   ],
-   "id": "b49ed33463a6",
    "first_seen": "2026-12-26"
   },
   {
@@ -997,31 +862,6 @@
     "See the full advert for requirements"
    ],
    "id": "f0902921e5bc",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "title": "SCADA / Automation Engineer",
-   "employer": "Water and Sanitation Corporation ( WASAC )",
-   "country": "Rwanda",
-   "location": "Rwanda",
-   "url": "https://www.greatrwandajobs.com/search-job/job-detail/job-SCADA-Automation-Engineer-job-at-Water-and-Sanitation-Corporation-WASAC-50019",
-   "source": "Great Rwanda Jobs",
-   "deadline": "2026-12-31",
-   "collected_by": "great_jobs_boards",
-   "disciplines": [
-    "Electrical",
-    "Water"
-   ],
-   "roles": [
-    "Engineering"
-   ],
-   "level": "Entry Level",
-   "qualification": "Bachelor's",
-   "experience": "Not stated in the advert",
-   "requirements": [
-    "See the full advert for requirements"
-   ],
-   "id": "2fb4c87bdc99",
    "first_seen": "2026-12-26"
   }
  ]
