@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "Collected automatically from public job boards and checked against our course and level filters, plus adverts checked by hand. Always confirm details on the original advert before applying.",
  "coverage": {
-  "Uganda": "Read Great Uganda Jobs, plus adverts sent to the Faculty. 20 matching adverts in this update.",
+  "Uganda": "Read Great Uganda Jobs, plus adverts sent to the Faculty. 19 matching adverts in this update.",
   "Kenya": "Adverts sent to the Faculty only; no job board for this country is set up yet. 2 matching adverts in this update.",
   "Tanzania": "Read Great Tanzania Jobs, plus adverts sent to the Faculty. 4 matching adverts in this update.",
   "Rwanda": "Read Great Rwanda Jobs, plus adverts sent to the Faculty. 6 matching adverts in this update.",
@@ -510,33 +510,6 @@
    "first_seen": "2026-12-26"
   },
   {
-   "title": "Industrial Area Project Contract Engineer",
-   "employer": "TotalEnergies",
-   "country": "Uganda",
-   "location": "Kampala",
-   "url": "https://www.greatugandajobs.com/search-job/job-detail/job-Industrial-Area-Project-Contract-Engineer-job-at-TotalEnergies-113107",
-   "source": "Great Uganda Jobs",
-   "deadline": "2027-01-01",
-   "collected_by": "great_jobs_boards",
-   "disciplines": [
-    "Civil",
-    "Electrical",
-    "Mechanical"
-   ],
-   "roles": [
-    "Engineering",
-    "Project Management"
-   ],
-   "level": "Entry Level",
-   "qualification": "Diploma",
-   "experience": "Not stated in the advert",
-   "requirements": [
-    "See the full advert for requirements"
-   ],
-   "id": "c63c01c02867",
-   "first_seen": "2026-12-26"
-  },
-  {
    "title": "Recruitment Executive - Trainee",
    "employer": "Litarm Consults",
    "country": "Uganda",
@@ -614,6 +587,32 @@
    "first_seen": "2026-12-29"
   },
   {
+   "title": "Mechanics (6 positions)",
+   "employer": "CR-Consortium",
+   "country": "Tanzania",
+   "location": "Tanzania",
+   "url": "https://www.greattanzaniajobs.com/employers/job-detail/job-Mechanics-6-positions-job-at-CR-Consortium-91918",
+   "source": "Great Tanzania Jobs",
+   "deadline": "2027-01-12",
+   "collected_by": "great_jobs_boards",
+   "disciplines": [
+    "Civil",
+    "Electrical",
+    "Mechanical"
+   ],
+   "roles": [
+    "Engineering"
+   ],
+   "level": "Entry Level",
+   "qualification": "Bachelor's",
+   "experience": "Not stated in the advert",
+   "requirements": [
+    "See the full advert for requirements"
+   ],
+   "id": "ab5c528a332f",
+   "first_seen": "2027-01-02"
+  },
+  {
    "title": "UAV Survey Pilot and Photogrammetrist",
    "employer": "Tanzania GIS & ICT Solutions (TANGIS) Limited",
    "country": "Tanzania",
@@ -687,30 +686,6 @@
     "See the full advert for requirements"
    ],
    "id": "37335eb27d0b",
-   "first_seen": "2026-12-26"
-  },
-  {
-   "title": "Instrumentation Engineer",
-   "employer": "Dangote Cement PLC",
-   "country": "Tanzania",
-   "location": "Tanzania",
-   "url": "https://www.greattanzaniajobs.com/employers/job-detail/job-Instrumentation-Engineer-job-at-Dangote-Cement-PLC-91207",
-   "source": "Great Tanzania Jobs",
-   "deadline": "2027-01-01",
-   "collected_by": "great_jobs_boards",
-   "disciplines": [
-    "Electrical"
-   ],
-   "roles": [
-    "Engineering"
-   ],
-   "level": "Entry Level",
-   "qualification": "Bachelor's",
-   "experience": "Not stated in the advert",
-   "requirements": [
-    "See the full advert for requirements"
-   ],
-   "id": "c41b0b537480",
    "first_seen": "2026-12-26"
   },
   {
